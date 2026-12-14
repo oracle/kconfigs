@@ -1,6 +1,6 @@
 #
 # Automatically generated file; DO NOT EDIT.
-# Linux/arm64 6.18.67 Kernel Configuration
+# Linux/arm64 6.18.68 Kernel Configuration
 #
 CONFIG_CC_VERSION_TEXT="gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0"
 CONFIG_CC_IS_GCC=y
@@ -6282,6 +6282,7 @@ CONFIG_DRM_HISI_KIRIN=m
 # CONFIG_DRM_LOGICVC is not set
 CONFIG_DRM_MEDIATEK=m
 CONFIG_DRM_MEDIATEK_DP=m
+CONFIG_DRM_MEDIATEK_HDMI_COMMON=m
 CONFIG_DRM_MEDIATEK_HDMI=m
 CONFIG_DRM_MXS=y
 CONFIG_DRM_MXSFB=m
