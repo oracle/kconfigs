@@ -3,6 +3,7 @@
 import asyncio
 import json
 from pathlib import Path
+from typing import Mapping
 
 import pytest
 
@@ -140,9 +141,12 @@ def test_github_index_resolves_latest_matching_tag(
     }
 
     async def download_file_mem(
-        url: str, checksum: tuple[str, str] | None = None
+        url: str,
+        checksum: tuple[str, str] | None = None,
+        *,
+        headers: Mapping[str, str] | None = None,
     ) -> bytes:
-        del checksum
+        del checksum, headers
         calls.append(url)
         tags = [
             {"name": name, "tarball_url": f"{repo_url}/tarball/{name}"}

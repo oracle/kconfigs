@@ -10,6 +10,7 @@ from asyncio.subprocess import create_subprocess_exec
 from functools import cache
 from pathlib import Path
 from typing import Any
+from typing import Mapping
 from urllib.parse import urlparse
 
 import aiofiles
@@ -123,7 +124,11 @@ class DownloadManager:
             )
 
     async def download_file_mem(
-        self, url: str, checksum: tuple[str, str] | None = None
+        self,
+        url: str,
+        checksum: tuple[str, str] | None = None,
+        *,
+        headers: Mapping[str, str] | None = None,
     ) -> bytes:
         errors = []
         for i in range(self.RETRIES):
@@ -131,7 +136,10 @@ class DownloadManager:
                 h = hashlib.new(checksum[0])
             out = io.BytesIO()
             try:
-                async with self.sem, self.session.get(url) as resp:
+                async with (
+                    self.sem,
+                    self.session.get(url, headers=headers) as resp,
+                ):
                     print(f"Download {url} to mem [try {i + 1}/{self.RETRIES}]")
                     async for chunk in resp.content.iter_chunked(4096):
                         if checksum:
@@ -141,7 +149,8 @@ class DownloadManager:
             except ClientResponseError as err:
                 if err.status == 404:
                     raise
-                errors.append(err)
+                # The exception repr includes request headers.
+                errors.append(str(err))
             await asyncio.sleep(1)
         else:
             # loop terminated after retries,
@@ -182,9 +191,14 @@ async def download_file(
 
 
 async def download_file_mem(
-    url: str, checksum: tuple[str, str] | None = None
+    url: str,
+    checksum: tuple[str, str] | None = None,
+    *,
+    headers: Mapping[str, str] | None = None,
 ) -> bytes:
-    return await download_manager().download_file_mem(url, checksum=checksum)
+    return await download_manager().download_file_mem(
+        url, checksum=checksum, headers=headers
+    )
 
 
 async def head_file(url: str) -> CIMultiDictProxy[str]:

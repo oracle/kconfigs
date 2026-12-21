@@ -1,6 +1,7 @@
 # Copyright (c) 2024, Oracle and/or/ its affiliates.
 # Licensed under the terms of the GNU General Public License.
 import json
+import os
 import re
 import urllib.parse
 from itertools import count
@@ -47,9 +48,13 @@ async def _query_latest_tag(index_id: GithubIndexId) -> GithubIndexStateData:
     owner, repo, tag_pattern = index_id
     pattern = re.compile(tag_pattern)
     url = f"https://api.github.com/repos/{owner}/{repo}/tags"
+    token = os.getenv("GITHUB_TOKEN")
+    headers = {"Authorization": f"Bearer {token}"} if token else None
     per_page = 100
     for page in count(1):
-        data = await download_file_mem(f"{url}?per_page={per_page}&page={page}")
+        data = await download_file_mem(
+            f"{url}?per_page={per_page}&page={page}", headers=headers
+        )
         tags = json.loads(data)
         for tag in tags:
             if pattern.fullmatch(tag["name"]):
