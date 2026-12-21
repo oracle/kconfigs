@@ -1,7 +1,9 @@
 # Copyright (c) 2024, Oracle and/or/ its affiliates.
 # Licensed under the terms of the GNU General Public License.
 import json
+import re
 import urllib.parse
+from itertools import count
 from pathlib import Path
 from typing import Mapping
 from typing import NamedTuple
@@ -21,13 +23,13 @@ from kconfigs.util import download_file_mem
 class GithubIndexId(NamedTuple):
     owner: str
     repo: str
+    tag_pattern: str
 
     def __str__(self) -> str:
-        return f"github-{self.owner}-{self.repo}"
+        return f"github-{self.owner}-{self.repo}:{self.tag_pattern}"
 
 
 class GithubIndexStateData(TypedDict):
-    release_id: int | str
     tag_name: str
     tarball_url: str
 
@@ -41,16 +43,23 @@ def _repo_parts(index: str) -> tuple[str, str]:
     return owner, repo
 
 
-async def _query_latest_release(owner: str, repo: str) -> GithubIndexStateData:
-    url = f"https://api.github.com/repos/{owner}/{repo}/releases"
-    data = await download_file_mem(url)
-    resp = json.loads(data.decode("utf-8"))
-    release = resp[0]
-    return {
-        "release_id": release.get("id", release["tarball_url"]),
-        "tag_name": release.get("tag_name", ""),
-        "tarball_url": release["tarball_url"],
-    }
+async def _query_latest_tag(index_id: GithubIndexId) -> GithubIndexStateData:
+    owner, repo, tag_pattern = index_id
+    pattern = re.compile(tag_pattern)
+    url = f"https://api.github.com/repos/{owner}/{repo}/tags"
+    per_page = 100
+    for page in count(1):
+        data = await download_file_mem(f"{url}?per_page={per_page}&page={page}")
+        tags = json.loads(data)
+        for tag in tags:
+            if pattern.fullmatch(tag["name"]):
+                return {
+                    "tag_name": tag["name"],
+                    "tarball_url": tag["tarball_url"],
+                }
+        if len(tags) < per_page:
+            break
+    raise ValueError(f"No tag in {owner}/{repo} matches {tag_pattern!r}")
 
 
 class GithubIndex(Index):
@@ -61,16 +70,17 @@ class GithubIndex(Index):
                 f"{type(self).__name__} requires GithubIndexId, "
                 f"not {type(index_id).__name__}"
             )
-        self.owner = index_id.owner
-        self.repo = index_id.repo
+        self.github_id = index_id
 
     @classmethod
     def index_id(cls, dc: DistroConfig) -> GithubIndexId:
-        return GithubIndexId(*_repo_parts(dc.index))
+        if dc.tag_pattern is None:
+            raise ValueError(f"{dc.name} requires a GitHub tag_pattern")
+        return GithubIndexId(*_repo_parts(dc.index), dc.tag_pattern)
 
     @alru_cache
     async def check(self) -> IndexState:
-        data = await _query_latest_release(self.owner, self.repo)
+        data = await _query_latest_tag(self.github_id)
         return IndexState(
             self.name, str(self.id), cast(Mapping[str, JSON], data)
         )

@@ -108,58 +108,83 @@ def test_upstream_index_resolves_release_lines_from_shared_feed(
     assert calls == ["https://kernel.example.com/feeds/kdist.xml"]
 
 
-def make_github_distro() -> DistroConfig:
+def make_github_distro(tag_pattern: str) -> DistroConfig:
     return DistroConfig(
         name="GitHub Test",
-        version="4.14",
+        version="OpenELA",
         arch="x86_64",
         package="linux",
         fetcher="kconfigs.github.GithubIndex",
         extractor="kconfigs.upstream.DefconfigExtractor",
         index="https://github.com/openela/kernel-lts",
         key="NOVERIFY-GITHUB",
+        tag_pattern=tag_pattern,
     )
 
 
-def test_github_index_wraps_latest_release_tarball(
+def test_github_index_resolves_latest_matching_tag(
     tmp_path: Path, monkeypatch: pytest.MonkeyPatch
 ) -> None:
     calls: list[str] = []
-    releases = [
-        {
-            "id": 42,
-            "tag_name": "v4.14.350-openela",
-            "tarball_url": "https://api.github.com/repos/openela/kernel-lts/tarball/v4.14.350-openela",
-        }
+    repo_url = "https://api.github.com/repos/openela/kernel-lts"
+    page_1 = [
+        "v5.4.301-openela-rc1",
+        "v5.4.300-openela",
+        "v5.4.299-openela",
+        *(f"v6.1.{patch}" for patch in range(97)),
     ]
+    page_2 = ["v4.14.350-openela", "v4.14.349-openela"]
+    tags_by_url = {
+        f"{repo_url}/tags?per_page=100&page=1": page_1,
+        f"{repo_url}/tags?per_page=100&page=2": page_2,
+    }
 
     async def download_file_mem(
         url: str, checksum: tuple[str, str] | None = None
     ) -> bytes:
         del checksum
         calls.append(url)
-        return json.dumps(releases).encode("utf-8")
+        tags = [
+            {"name": name, "tarball_url": f"{repo_url}/tarball/{name}"}
+            for name in tags_by_url[url]
+        ]
+        return json.dumps(tags).encode("utf-8")
 
     monkeypatch.setattr(github_module, "download_file_mem", download_file_mem)
 
-    dc = make_github_distro()
-    index = GithubIndex(GithubIndex.index_id(dc), tmp_path)
-    artifact = asyncio.run(index.resolve(dc))
+    async def exercise() -> None:
+        for tag_pattern, expected_tag in (
+            (r"v5\.4\.\d+-openela", "v5.4.300-openela"),
+            (r"v4\.14\.\d+-openela", "v4.14.350-openela"),
+        ):
+            dc = make_github_distro(tag_pattern)
+            index_id = GithubIndex.index_id(dc)
+            index = GithubIndex(index_id, tmp_path)
+            state = await index.check()
+            artifact = await index.resolve(dc)
+            tarball_url = f"{repo_url}/tarball/{expected_tag}"
 
-    assert calls == ["https://api.github.com/repos/openela/kernel-lts/releases"]
-    assert artifact.url == releases[0]["tarball_url"]
-    assert artifact.checksum is None
-    assert artifact.signature_url is None
-    assert artifact.source_index_state == IndexState(
-        "kconfigs.github.GithubIndex",
-        "github-openela-kernel-lts",
-        {
-            "release_id": 42,
-            "tag_name": "v4.14.350-openela",
-            "tarball_url": releases[0]["tarball_url"],
-        },
-    )
-    assert artifact.version == "v4.14.350-openela"
+            assert artifact.url == tarball_url
+            assert artifact.checksum is None
+            assert artifact.signature_url is None
+            assert (
+                artifact.source_index_state
+                == state
+                == IndexState(
+                    "kconfigs.github.GithubIndex",
+                    f"github-openela-kernel-lts:{tag_pattern}",
+                    {"tag_name": expected_tag, "tarball_url": tarball_url},
+                )
+            )
+            assert artifact.version == expected_tag
+
+    asyncio.run(exercise())
+
+    assert calls == [
+        f"{repo_url}/tags?per_page=100&page=1",
+        f"{repo_url}/tags?per_page=100&page=1",
+        f"{repo_url}/tags?per_page=100&page=2",
+    ]
 
 
 def make_android_distro() -> DistroConfig:

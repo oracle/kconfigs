@@ -23,3 +23,4 @@ class DistroConfig:
     codename: str | None = None
     category: str | None = None
     repo: str | None = None
+    tag_pattern: str | None = None
