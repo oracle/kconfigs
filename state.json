@@ -4,88 +4,88 @@
             "artifact": {
                 "checksum": [
                     "sha256",
-                    "9a885fa0a97e4933173b98044c48fec97cfaa8a6a0252f16e4b8f60d938052e9"
+                    "6c8577edb892868fe11c6a52459ee23f5e88ca6b68119bed8fbf25604b13108c"
                 ],
                 "signature_url": null,
                 "source_index_state": {
                     "data": {
                         "checksum": [
                             "sha256",
-                            "60c01de14eef82c9766f07bfdedeb4bb9cb1e84a75503003c7741205fa77c29e"
+                            "cbbcbed783f1bb35250b5ad89700664f4975970d9581fea323439fb6f01ce310"
                         ],
-                        "primary_url": "https://repo.almalinux.org/almalinux/10/BaseOS/aarch64/os/repodata/60c01de14eef82c9766f07bfdedeb4bb9cb1e84a75503003c7741205fa77c29e-primary.sqlite.bz2"
+                        "primary_url": "https://repo.almalinux.org/almalinux/10/BaseOS/aarch64/os/repodata/cbbcbed783f1bb35250b5ad89700664f4975970d9581fea323439fb6f01ce310-primary.sqlite.bz2"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://repo.almalinux.org/almalinux/10/BaseOS/aarch64/os/ key=RPM-GPG-KEY-AlmaLinux-10"
                 },
-                "url": "https://repo.almalinux.org/almalinux/10/BaseOS/aarch64/os/Packages/kernel-core-6.12.0-264.28.1.el10_3.aarch64.rpm",
-                "version": "6.12.0-264.28.1.el10_3"
+                "url": "https://repo.almalinux.org/almalinux/10/BaseOS/aarch64/os/Packages/kernel-core-6.12.0-264.29.1.el10_3.aarch64.rpm",
+                "version": "6.12.0-264.29.1.el10_3"
             }
         },
         "Alma Linux 10 ppc64le": {
             "artifact": {
                 "checksum": [
                     "sha256",
-                    "86b6b84e10924474aa9f2c7a89232638c50f3e04e1c90bf2920f478da1a1cd7b"
+                    "575cbd905d239482ba2213e2ad73523749c044bd3afa5cd730a7df31023703ab"
                 ],
                 "signature_url": null,
                 "source_index_state": {
                     "data": {
                         "checksum": [
                             "sha256",
-                            "67f3a08b5e51731c2565b164c3fcd8778f32f8bb1b42456e6d5ca21b2e93b8bf"
+                            "c37a5ab86046f53bfaef36b88acb3f2364c4ca499fb8fdf04bafaab3ca3bbde4"
                         ],
-                        "primary_url": "https://repo.almalinux.org/almalinux/10/BaseOS/ppc64le/os/repodata/67f3a08b5e51731c2565b164c3fcd8778f32f8bb1b42456e6d5ca21b2e93b8bf-primary.sqlite.bz2"
+                        "primary_url": "https://repo.almalinux.org/almalinux/10/BaseOS/ppc64le/os/repodata/c37a5ab86046f53bfaef36b88acb3f2364c4ca499fb8fdf04bafaab3ca3bbde4-primary.sqlite.bz2"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://repo.almalinux.org/almalinux/10/BaseOS/ppc64le/os/ key=RPM-GPG-KEY-AlmaLinux-10"
                 },
-                "url": "https://repo.almalinux.org/almalinux/10/BaseOS/ppc64le/os/Packages/kernel-core-6.12.0-264.28.1.el10_3.ppc64le.rpm",
-                "version": "6.12.0-264.28.1.el10_3"
+                "url": "https://repo.almalinux.org/almalinux/10/BaseOS/ppc64le/os/Packages/kernel-core-6.12.0-264.29.1.el10_3.ppc64le.rpm",
+                "version": "6.12.0-264.29.1.el10_3"
             }
         },
         "Alma Linux 10 s390x": {
             "artifact": {
                 "checksum": [
                     "sha256",
-                    "035ffddfa00d7c6fac809fd4876b3e61edfce43464e49a9dc8245e73ac639e79"
+                    "3e71fcdf0dad7a4f859991df3a747a6cd4ae6a7d23035dab1acbce08ddd5069e"
                 ],
                 "signature_url": null,
                 "source_index_state": {
                     "data": {
                         "checksum": [
                             "sha256",
-                            "58ba4799697ab232dab15e079ded06e8b80ee656383c5c017a2cafb21deb74e9"
+                            "a4f5becfde0c10890e5fe314c950351907874894089b61b81b5c01bdf4d2455b"
                         ],
-                        "primary_url": "https://repo.almalinux.org/almalinux/10/BaseOS/s390x/os/repodata/58ba4799697ab232dab15e079ded06e8b80ee656383c5c017a2cafb21deb74e9-primary.sqlite.bz2"
+                        "primary_url": "https://repo.almalinux.org/almalinux/10/BaseOS/s390x/os/repodata/a4f5becfde0c10890e5fe314c950351907874894089b61b81b5c01bdf4d2455b-primary.sqlite.bz2"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://repo.almalinux.org/almalinux/10/BaseOS/s390x/os/ key=RPM-GPG-KEY-AlmaLinux-10"
                 },
-                "url": "https://repo.almalinux.org/almalinux/10/BaseOS/s390x/os/Packages/kernel-core-6.12.0-264.28.1.el10_3.s390x.rpm",
-                "version": "6.12.0-264.28.1.el10_3"
+                "url": "https://repo.almalinux.org/almalinux/10/BaseOS/s390x/os/Packages/kernel-core-6.12.0-264.29.1.el10_3.s390x.rpm",
+                "version": "6.12.0-264.29.1.el10_3"
             }
         },
         "Alma Linux 10 x86_64": {
             "artifact": {
                 "checksum": [
                     "sha256",
-                    "5105c61e3a75b9d978764214cef1cac620cd7d3bf1694c6aec9ee13888935547"
+                    "eb38174cb62bc1441c3baa8399152dde51431c0a6ec88cacff126c640582f832"
                 ],
                 "signature_url": null,
                 "source_index_state": {
                     "data": {
                         "checksum": [
                             "sha256",
-                            "087bf6b73f482f77faeef975e219d789aa87bd1b750d06c7bb7dc013a0637907"
+                            "d21e4bef4f7702979d71cb40e2e2938b423b513af4e7be5504aec74a06848026"
                         ],
-                        "primary_url": "https://repo.almalinux.org/almalinux/10/BaseOS/x86_64/os/repodata/087bf6b73f482f77faeef975e219d789aa87bd1b750d06c7bb7dc013a0637907-primary.sqlite.bz2"
+                        "primary_url": "https://repo.almalinux.org/almalinux/10/BaseOS/x86_64/os/repodata/d21e4bef4f7702979d71cb40e2e2938b423b513af4e7be5504aec74a06848026-primary.sqlite.bz2"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://repo.almalinux.org/almalinux/10/BaseOS/x86_64/os/ key=RPM-GPG-KEY-AlmaLinux-10"
                 },
-                "url": "https://repo.almalinux.org/almalinux/10/BaseOS/x86_64/os/Packages/kernel-core-6.12.0-264.28.1.el10_3.x86_64.rpm",
-                "version": "6.12.0-264.28.1.el10_3"
+                "url": "https://repo.almalinux.org/almalinux/10/BaseOS/x86_64/os/Packages/kernel-core-6.12.0-264.29.1.el10_3.x86_64.rpm",
+                "version": "6.12.0-264.29.1.el10_3"
             }
         },
         "Alma Linux 8 aarch64": {
@@ -99,9 +99,9 @@
                     "data": {
                         "checksum": [
                             "sha256",
-                            "aca0eece0904abcd150eae6d955460f14cd4b5979b7b1a796bc0720cdc537e4d"
+                            "8aff96ab90407c4bee633b00836c8bedd61715a27dbfb8bbde458d9956474e54"
                         ],
-                        "primary_url": "https://repo.almalinux.org/almalinux/8/BaseOS/aarch64/os/repodata/aca0eece0904abcd150eae6d955460f14cd4b5979b7b1a796bc0720cdc537e4d-primary.sqlite.bz2"
+                        "primary_url": "https://repo.almalinux.org/almalinux/8/BaseOS/aarch64/os/repodata/8aff96ab90407c4bee633b00836c8bedd61715a27dbfb8bbde458d9956474e54-primary.sqlite.bz2"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://repo.almalinux.org/almalinux/8/BaseOS/aarch64/os/ key=RPM-GPG-KEY-AlmaLinux-8"
@@ -121,9 +121,9 @@
                     "data": {
                         "checksum": [
                             "sha256",
-                            "3acc64748498722ee63113f5cf9278eaf9bb109cf57d10e0181062248c857b60"
+                            "f1f58fcb8258d630a0ce7b41b7a7d97d2d4fbe6caf9df0995df1bd4e9952baeb"
                         ],
-                        "primary_url": "https://repo.almalinux.org/almalinux/8/BaseOS/ppc64le/os/repodata/3acc64748498722ee63113f5cf9278eaf9bb109cf57d10e0181062248c857b60-primary.sqlite.bz2"
+                        "primary_url": "https://repo.almalinux.org/almalinux/8/BaseOS/ppc64le/os/repodata/f1f58fcb8258d630a0ce7b41b7a7d97d2d4fbe6caf9df0995df1bd4e9952baeb-primary.sqlite.bz2"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://repo.almalinux.org/almalinux/8/BaseOS/ppc64le/os/ key=RPM-GPG-KEY-AlmaLinux-8"
@@ -143,9 +143,9 @@
                     "data": {
                         "checksum": [
                             "sha256",
-                            "cf727601568729573e323e28fbd5d5cff438b32176ea51116bd06e8d234ef845"
+                            "83e5b48b1f3b5a64c466bbf7ad56008fc766c0a4d956f1ab188cc4bd4919f6b7"
                         ],
-                        "primary_url": "https://repo.almalinux.org/almalinux/8/BaseOS/s390x/os/repodata/cf727601568729573e323e28fbd5d5cff438b32176ea51116bd06e8d234ef845-primary.sqlite.bz2"
+                        "primary_url": "https://repo.almalinux.org/almalinux/8/BaseOS/s390x/os/repodata/83e5b48b1f3b5a64c466bbf7ad56008fc766c0a4d956f1ab188cc4bd4919f6b7-primary.sqlite.bz2"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://repo.almalinux.org/almalinux/8/BaseOS/s390x/os/ key=RPM-GPG-KEY-AlmaLinux-8"
@@ -165,9 +165,9 @@
                     "data": {
                         "checksum": [
                             "sha256",
-                            "9c0b27bebce09716c06810b74713016c7c5c6d978a1a02b68ddf0220e29cfe91"
+                            "47b8c69ba078c5ba21c48b19219c904749dfdfa5c0558baedbeb4e859bf0a577"
                         ],
-                        "primary_url": "https://repo.almalinux.org/almalinux/8/BaseOS/x86_64/os/repodata/9c0b27bebce09716c06810b74713016c7c5c6d978a1a02b68ddf0220e29cfe91-primary.sqlite.bz2"
+                        "primary_url": "https://repo.almalinux.org/almalinux/8/BaseOS/x86_64/os/repodata/47b8c69ba078c5ba21c48b19219c904749dfdfa5c0558baedbeb4e859bf0a577-primary.sqlite.bz2"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://repo.almalinux.org/almalinux/8/BaseOS/x86_64/os/ key=RPM-GPG-KEY-AlmaLinux-8"
@@ -187,9 +187,9 @@
                     "data": {
                         "checksum": [
                             "sha256",
-                            "20828cb5a1671e86f177d21a413b0e86b63eb1291d86353666fa13833fef2084"
+                            "1d997994ea942cdf1dce59ce188e2227e9d86845f250c0d5aa6fd07a3dc30efa"
                         ],
-                        "primary_url": "https://repo.almalinux.org/almalinux/9/BaseOS/aarch64/os/repodata/20828cb5a1671e86f177d21a413b0e86b63eb1291d86353666fa13833fef2084-primary.sqlite.bz2"
+                        "primary_url": "https://repo.almalinux.org/almalinux/9/BaseOS/aarch64/os/repodata/1d997994ea942cdf1dce59ce188e2227e9d86845f250c0d5aa6fd07a3dc30efa-primary.sqlite.bz2"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://repo.almalinux.org/almalinux/9/BaseOS/aarch64/os/ key=RPM-GPG-KEY-AlmaLinux-9"
@@ -209,9 +209,9 @@
                     "data": {
                         "checksum": [
                             "sha256",
-                            "f95b6cb82cba8f4ca46100a13a96192d6a165337419a9e0a7f244c30e9f99c14"
+                            "183be70b78f4e29573a37bfaa6c40223189e9bfc9d965450972c1be41d406ac7"
                         ],
-                        "primary_url": "https://repo.almalinux.org/almalinux/9/BaseOS/ppc64le/os/repodata/f95b6cb82cba8f4ca46100a13a96192d6a165337419a9e0a7f244c30e9f99c14-primary.sqlite.bz2"
+                        "primary_url": "https://repo.almalinux.org/almalinux/9/BaseOS/ppc64le/os/repodata/183be70b78f4e29573a37bfaa6c40223189e9bfc9d965450972c1be41d406ac7-primary.sqlite.bz2"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://repo.almalinux.org/almalinux/9/BaseOS/ppc64le/os/ key=RPM-GPG-KEY-AlmaLinux-9"
@@ -231,9 +231,9 @@
                     "data": {
                         "checksum": [
                             "sha256",
-                            "cf463b43f4737cb717ca6c36dad20a79319d05d9f6f12efa98c5c23149e7ae15"
+                            "db7b4c451d27f7bbbacd1f0daeca09bc3527583b472812a57eedc0007b11229d"
                         ],
-                        "primary_url": "https://repo.almalinux.org/almalinux/9/BaseOS/s390x/os/repodata/cf463b43f4737cb717ca6c36dad20a79319d05d9f6f12efa98c5c23149e7ae15-primary.sqlite.bz2"
+                        "primary_url": "https://repo.almalinux.org/almalinux/9/BaseOS/s390x/os/repodata/db7b4c451d27f7bbbacd1f0daeca09bc3527583b472812a57eedc0007b11229d-primary.sqlite.bz2"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://repo.almalinux.org/almalinux/9/BaseOS/s390x/os/ key=RPM-GPG-KEY-AlmaLinux-9"
@@ -253,9 +253,9 @@
                     "data": {
                         "checksum": [
                             "sha256",
-                            "535ac8b679617c079cef595a453148356254e8335f164678450553bc4db44daf"
+                            "ac879795b42a740b614ecb727b3072356cf1906d29677ef1cab11bcb9cfd63e1"
                         ],
-                        "primary_url": "https://repo.almalinux.org/almalinux/9/BaseOS/x86_64/os/repodata/535ac8b679617c079cef595a453148356254e8335f164678450553bc4db44daf-primary.sqlite.bz2"
+                        "primary_url": "https://repo.almalinux.org/almalinux/9/BaseOS/x86_64/os/repodata/ac879795b42a740b614ecb727b3072356cf1906d29677ef1cab11bcb9cfd63e1-primary.sqlite.bz2"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://repo.almalinux.org/almalinux/9/BaseOS/x86_64/os/ key=RPM-GPG-KEY-AlmaLinux-9"
@@ -271,16 +271,16 @@
                 "source_index_state": {
                     "data": {
                         "month": 10,
-                        "revision": 3,
-                        "url": "https://dl.google.com/android/gki/gki-certified-boot-android12-5.10-2026-10_r3.zip",
-                        "version": "2026-10_r3",
+                        "revision": 4,
+                        "url": "https://dl.google.com/android/gki/gki-certified-boot-android12-5.10-2026-10_r4.zip",
+                        "version": "2026-10_r4",
                         "year": 2026
                     },
                     "kind": "kconfigs.android.AndroidGkiIndex",
                     "uid": "https://source.android.com/docs/core/architecture/kernel/gki-android12-5_10-release-builds"
                 },
-                "url": "https://dl.google.com/android/gki/gki-certified-boot-android12-5.10-2026-10_r3.zip",
-                "version": "2026-10_r3"
+                "url": "https://dl.google.com/android/gki/gki-certified-boot-android12-5.10-2026-10_r4.zip",
+                "version": "2026-10_r4"
             }
         },
         "Android 13 (5.10) aarch64": {
@@ -328,16 +328,16 @@
                 "source_index_state": {
                     "data": {
                         "month": 10,
-                        "revision": 3,
-                        "url": "https://dl.google.com/android/gki/gki-certified-boot-android14-5.15-2026-10_r3.zip",
-                        "version": "2026-10_r3",
+                        "revision": 4,
+                        "url": "https://dl.google.com/android/gki/gki-certified-boot-android14-5.15-2026-10_r4.zip",
+                        "version": "2026-10_r4",
                         "year": 2026
                     },
                     "kind": "kconfigs.android.AndroidGkiIndex",
                     "uid": "https://source.android.com/docs/core/architecture/kernel/gki-android14-5_15-release-builds"
                 },
-                "url": "https://dl.google.com/android/gki/gki-certified-boot-android14-5.15-2026-10_r3.zip",
-                "version": "2026-10_r3"
+                "url": "https://dl.google.com/android/gki/gki-certified-boot-android14-5.15-2026-10_r4.zip",
+                "version": "2026-10_r4"
             }
         },
         "Android 14 (6.1) aarch64": {
@@ -366,16 +366,16 @@
                 "source_index_state": {
                     "data": {
                         "month": 10,
-                        "revision": 6,
-                        "url": "https://dl.google.com/android/gki/gki-certified-boot-android15-6.6-2026-10_r6.zip",
-                        "version": "2026-10_r6",
+                        "revision": 7,
+                        "url": "https://dl.google.com/android/gki/gki-certified-boot-android15-6.6-2026-10_r7.zip",
+                        "version": "2026-10_r7",
                         "year": 2026
                     },
                     "kind": "kconfigs.android.AndroidGkiIndex",
                     "uid": "https://source.android.com/docs/core/architecture/kernel/gki-android15-6_6-release-builds"
                 },
-                "url": "https://dl.google.com/android/gki/gki-certified-boot-android15-6.6-2026-10_r6.zip",
-                "version": "2026-10_r6"
+                "url": "https://dl.google.com/android/gki/gki-certified-boot-android15-6.6-2026-10_r7.zip",
+                "version": "2026-10_r7"
             }
         },
         "Android 16 (6.12) aarch64": {
@@ -385,16 +385,16 @@
                 "source_index_state": {
                     "data": {
                         "month": 12,
-                        "revision": 7,
-                        "url": "https://dl.google.com/android/gki/gki-certified-boot-android16-6.12-2026-12_r7.zip",
-                        "version": "2026-12_r7",
+                        "revision": 8,
+                        "url": "https://dl.google.com/android/gki/gki-certified-boot-android16-6.12-2026-12_r8.zip",
+                        "version": "2026-12_r8",
                         "year": 2026
                     },
                     "kind": "kconfigs.android.AndroidGkiIndex",
                     "uid": "https://source.android.com/docs/core/architecture/kernel/gki-android16-6_12-release-builds"
                 },
-                "url": "https://dl.google.com/android/gki/gki-certified-boot-android16-6.12-2026-12_r7.zip",
-                "version": "2026-12_r7"
+                "url": "https://dl.google.com/android/gki/gki-certified-boot-android16-6.12-2026-12_r8.zip",
+                "version": "2026-12_r8"
             }
         },
         "Android 17 (6.18) aarch64": {
@@ -426,8 +426,8 @@
                 "source_index_state": {
                     "data": {
                         "db_url": "https://geo.mirror.pkgbuild.com/core/os/x86_64/core.db.tar.gz",
-                        "etag": "\"6b2a34aa-20094\"",
-                        "last_modified": "Tue, 22 Dec 2026 08:28:26 GMT"
+                        "etag": "\"6b2bd0cd-2015f\"",
+                        "last_modified": "Wed, 23 Dec 2026 13:46:53 GMT"
                     },
                     "kind": "kconfigs.pacman.PacmanIndex",
                     "uid": "https://geo.mirror.pkgbuild.com/core/os/x86_64/ repo=core"
@@ -843,7 +843,7 @@
                     "data": {
                         "checksum": [
                             "sha256",
-                            "ee3cef52ee0b97a4768c541161e3960bcc8a973423da116d1d71a96d5c94e83e"
+                            "c8aff3148a73577d4b0f9989d55ea53fba941f4ebbb00978baad6edb72c72eb9"
                         ],
                         "packages_path": "main/binary-arm64/Packages.xz"
                     },
@@ -865,7 +865,7 @@
                     "data": {
                         "checksum": [
                             "sha256",
-                            "1e06c496d56dbcf9bec16746be49778343310043a9aefd5d39fe9c17292d4b34"
+                            "90c7f09c84858ad45c3aa3e5dbaf9f9c1ffcc2933725d1a9b48d52278fa53e0a"
                         ],
                         "packages_path": "main/binary-amd64/Packages.xz"
                     },
@@ -1034,66 +1034,66 @@
             "artifact": {
                 "checksum": [
                     "sha256",
-                    "0ecbcedc261376fab34e135ab84a0aff6bd19337ea616f01333ee6b9f9ac8d5c"
+                    "335ccdb4a4b5886b6254b6557ae136b7dfc7c9cdba1c4cd017f2380e98dd19f2"
                 ],
                 "signature_url": null,
                 "source_index_state": {
                     "data": {
                         "checksum": [
                             "sha256",
-                            "91914b153a24b9c867c99316accef43c0e7f772a5d2cdba0071022305c3b3ed7"
+                            "71571ed1473e2e5442c129a8fbb6f31f9550b531910088e6791b9d8fd81a5e8f"
                         ],
-                        "primary_url": "https://dl.fedoraproject.org/pub/fedora/linux/development/rawhide/Everything/aarch64/os/repodata/91914b153a24b9c867c99316accef43c0e7f772a5d2cdba0071022305c3b3ed7-primary.sqlite.zst"
+                        "primary_url": "https://dl.fedoraproject.org/pub/fedora/linux/development/rawhide/Everything/aarch64/os/repodata/71571ed1473e2e5442c129a8fbb6f31f9550b531910088e6791b9d8fd81a5e8f-primary.sqlite.zst"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://dl.fedoraproject.org/pub/fedora/linux/development/rawhide/Everything/aarch64/os/ key=RPM-GPG-KEY-fedora-46-primary"
                 },
-                "url": "https://dl.fedoraproject.org/pub/fedora/linux/development/rawhide/Everything/aarch64/os/Packages/k/kernel-core-7.4.0-0.rc7.261218g93204efc930b.57.fc46.aarch64.rpm",
-                "version": "7.4.0-0.rc7.261218g93204efc930b.57.fc46"
+                "url": "https://dl.fedoraproject.org/pub/fedora/linux/development/rawhide/Everything/aarch64/os/Packages/k/kernel-core-7.5.0-0.rc0.261221g64d0b2eb8742.60.fc46.aarch64.rpm",
+                "version": "7.5.0-0.rc0.261221g64d0b2eb8742.60.fc46"
             }
         },
         "Fedora Rawhide x86_64": {
             "artifact": {
                 "checksum": [
                     "sha256",
-                    "c776ecd36a36635eab28b5d056f9666145809c8d68e42981e8da4a3f80209f95"
+                    "debd09f016f5e39ab7260d76534c39ab13f46b0e2e09a8d342eef4a280a5b08e"
                 ],
                 "signature_url": null,
                 "source_index_state": {
                     "data": {
                         "checksum": [
                             "sha256",
-                            "a422b87ae1bc55a1b0c633a1041f3ce88302dfb25c4c2752c874b29b5615dc23"
+                            "cb4334cfb20a161d6a4d52defbadddda02a516cacdfa4fd3895f4a68e0801dac"
                         ],
-                        "primary_url": "https://dl.fedoraproject.org/pub/fedora/linux/development/rawhide/Everything/x86_64/os/repodata/a422b87ae1bc55a1b0c633a1041f3ce88302dfb25c4c2752c874b29b5615dc23-primary.sqlite.zst"
+                        "primary_url": "https://dl.fedoraproject.org/pub/fedora/linux/development/rawhide/Everything/x86_64/os/repodata/cb4334cfb20a161d6a4d52defbadddda02a516cacdfa4fd3895f4a68e0801dac-primary.sqlite.zst"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://dl.fedoraproject.org/pub/fedora/linux/development/rawhide/Everything/x86_64/os/ key=RPM-GPG-KEY-fedora-46-primary"
                 },
-                "url": "https://dl.fedoraproject.org/pub/fedora/linux/development/rawhide/Everything/x86_64/os/Packages/k/kernel-core-7.4.0-0.rc7.261218g93204efc930b.57.fc46.x86_64.rpm",
-                "version": "7.4.0-0.rc7.261218g93204efc930b.57.fc46"
+                "url": "https://dl.fedoraproject.org/pub/fedora/linux/development/rawhide/Everything/x86_64/os/Packages/k/kernel-core-7.5.0-0.rc0.261221g64d0b2eb8742.60.fc46.x86_64.rpm",
+                "version": "7.5.0-0.rc0.261221g64d0b2eb8742.60.fc46"
             }
         },
         "Oracle Linux 10 (Red Hat Compatible) x86_64": {
             "artifact": {
                 "checksum": [
                     "sha256",
-                    "9088b138e000daabcf0b277c158192113f3b80e43cdfb1f3da3c0c094351ecc5"
+                    "31dd60ff96abfbca5d055d743e9f2177be0b7f5d5f48258fa127fd674f1fd5ec"
                 ],
                 "signature_url": null,
                 "source_index_state": {
                     "data": {
                         "checksum": [
                             "sha256",
-                            "b99a01e76e0fb224f3fe41d2d53d40b5df72e82978f0c0ac152a94e80616b1df"
+                            "a364d603d1465b4913c2b38a8f5b3107d70d5ba8290bb00d05029e4b17feb8d5"
                         ],
-                        "primary_url": "https://yum.oracle.com/repo/OracleLinux/OL10/baseos/latest/x86_64/repodata/b99a01e76e0fb224f3fe41d2d53d40b5df72e82978f0c0ac152a94e80616b1df-primary.sqlite.bz2"
+                        "primary_url": "https://yum.oracle.com/repo/OracleLinux/OL10/baseos/latest/x86_64/repodata/a364d603d1465b4913c2b38a8f5b3107d70d5ba8290bb00d05029e4b17feb8d5-primary.sqlite.bz2"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://yum.oracle.com/repo/OracleLinux/OL10/baseos/latest/x86_64/ key=RPM-GPG-KEY-oracle-ol10"
                 },
-                "url": "https://yum.oracle.com/repo/OracleLinux/OL10/baseos/latest/x86_64/getPackage/kernel-core-6.12.0-264.28.1.el10_3.x86_64.rpm",
-                "version": "6.12.0-264.28.1.el10_3"
+                "url": "https://yum.oracle.com/repo/OracleLinux/OL10/baseos/latest/x86_64/getPackage/kernel-core-6.12.0-264.29.1.el10_3.x86_64.rpm",
+                "version": "6.12.0-264.29.1.el10_3"
             }
         },
         "Oracle Linux 10 (UEK 8 - 64k Page) aarch64": {
@@ -1166,44 +1166,44 @@
             "artifact": {
                 "checksum": [
                     "sha256",
-                    "e843b761af77d95c355583801379ecc89d9b5c59d9b2f46424e6f47a2ea60276"
+                    "a48ed24aa303773c29760f8f1af943b0bf33e938074a529e3c4280e766c03fc4"
                 ],
                 "signature_url": null,
                 "source_index_state": {
                     "data": {
                         "checksum": [
                             "sha256",
-                            "519b5a1432ff5374bc13aec34cc3234cb0931d0be41f888e8d78a0deeb77d074"
+                            "cce5824eb5e7ec8190cf77a1d47af2af654b5aac1f20286765db6260726be8bb"
                         ],
-                        "primary_url": "https://yum.oracle.com/repo/OracleLinux/OL10/developer/UEKnext/aarch64/repodata/519b5a1432ff5374bc13aec34cc3234cb0931d0be41f888e8d78a0deeb77d074-primary.sqlite.bz2"
+                        "primary_url": "https://yum.oracle.com/repo/OracleLinux/OL10/developer/UEKnext/aarch64/repodata/cce5824eb5e7ec8190cf77a1d47af2af654b5aac1f20286765db6260726be8bb-primary.sqlite.bz2"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://yum.oracle.com/repo/OracleLinux/OL10/developer/UEKnext/aarch64/ key=RPM-GPG-KEY-oracle-development"
                 },
-                "url": "https://yum.oracle.com/repo/OracleLinux/OL10/developer/UEKnext/aarch64/getPackage/kernel-ueknext-core-7.3.4-0.el10ueknext.aarch64.rpm",
-                "version": "7.3.4-0.el10ueknext"
+                "url": "https://yum.oracle.com/repo/OracleLinux/OL10/developer/UEKnext/aarch64/getPackage/kernel-ueknext-core-7.3.5-0.el10ueknext.aarch64.rpm",
+                "version": "7.3.5-0.el10ueknext"
             }
         },
         "Oracle Linux 10 (UEK-NEXT) x86_64": {
             "artifact": {
                 "checksum": [
                     "sha256",
-                    "1e59ced554021cc4ebd2c714004269d9afd7b478557e20fed50328c2744abc15"
+                    "da7bd080719843b0c592677db58bfaa4c4cc91772946f8efff911992c745d549"
                 ],
                 "signature_url": null,
                 "source_index_state": {
                     "data": {
                         "checksum": [
                             "sha256",
-                            "0459ae01a40e56b4a6fdf65c7af1072c63cba88fc3af643e986b88d813274365"
+                            "b118f0cfb3ca8e51e9dcd72e18ca82cfa8d7f17d21c76f858033a8a8b6db2e0e"
                         ],
-                        "primary_url": "https://yum.oracle.com/repo/OracleLinux/OL10/developer/UEKnext/x86_64/repodata/0459ae01a40e56b4a6fdf65c7af1072c63cba88fc3af643e986b88d813274365-primary.sqlite.bz2"
+                        "primary_url": "https://yum.oracle.com/repo/OracleLinux/OL10/developer/UEKnext/x86_64/repodata/b118f0cfb3ca8e51e9dcd72e18ca82cfa8d7f17d21c76f858033a8a8b6db2e0e-primary.sqlite.bz2"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://yum.oracle.com/repo/OracleLinux/OL10/developer/UEKnext/x86_64/ key=RPM-GPG-KEY-oracle-development"
                 },
-                "url": "https://yum.oracle.com/repo/OracleLinux/OL10/developer/UEKnext/x86_64/getPackage/kernel-ueknext-core-7.3.4-0.el10ueknext.x86_64.rpm",
-                "version": "7.3.4-0.el10ueknext"
+                "url": "https://yum.oracle.com/repo/OracleLinux/OL10/developer/UEKnext/x86_64/getPackage/kernel-ueknext-core-7.3.5-0.el10ueknext.x86_64.rpm",
+                "version": "7.3.5-0.el10ueknext"
             }
         },
         "Oracle Linux 7 (Red Hat Compatible) x86_64": {
@@ -1342,22 +1342,22 @@
             "artifact": {
                 "checksum": [
                     "sha256",
-                    "66040675f63f9b110df8c857f1f0e37d2fa85a712dc357f58af2295715e52f97"
+                    "2695818425c5480155366a5256be67616acbe73de9df47266440ebcba766f44a"
                 ],
                 "signature_url": null,
                 "source_index_state": {
                     "data": {
                         "checksum": [
                             "sha256",
-                            "e6333991adc9add5330ea1afe209f89a20dd8896207aea29f54ce192fea98922"
+                            "e3dd74d6e5e58192683dccc488a0f7e782df9e8bfb91d759ba79c4492b4d9ae0"
                         ],
-                        "primary_url": "https://yum.oracle.com/repo/OracleLinux/OL8/baseos/latest/x86_64/repodata/e6333991adc9add5330ea1afe209f89a20dd8896207aea29f54ce192fea98922-primary.sqlite.bz2"
+                        "primary_url": "https://yum.oracle.com/repo/OracleLinux/OL8/baseos/latest/x86_64/repodata/e3dd74d6e5e58192683dccc488a0f7e782df9e8bfb91d759ba79c4492b4d9ae0-primary.sqlite.bz2"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://yum.oracle.com/repo/OracleLinux/OL8/baseos/latest/x86_64/ key=RPM-GPG-KEY-oracle-ol8"
                 },
-                "url": "https://yum.oracle.com/repo/OracleLinux/OL8/baseos/latest/x86_64/getPackage/kernel-core-4.18.0-553.198.1.el8_10.x86_64.rpm",
-                "version": "4.18.0-553.198.1.el8_10"
+                "url": "https://yum.oracle.com/repo/OracleLinux/OL8/baseos/latest/x86_64/getPackage/kernel-core-4.18.0-553.201.1.el8_10.x86_64.rpm",
+                "version": "4.18.0-553.201.1.el8_10"
             }
         },
         "Oracle Linux 8 (UEK 6) aarch64": {
@@ -1371,9 +1371,9 @@
                     "data": {
                         "checksum": [
                             "sha256",
-                            "cef2b8060a191363572405b1a106f1617b04c0bbec034efea0f0e66ad5330956"
+                            "574668d0a289a68799a6a9b598cb753aaf7466b08a3b54da6bd3a29c4253c029"
                         ],
-                        "primary_url": "https://yum.oracle.com/repo/OracleLinux/OL8/baseos/latest/aarch64/repodata/cef2b8060a191363572405b1a106f1617b04c0bbec034efea0f0e66ad5330956-primary.sqlite.bz2"
+                        "primary_url": "https://yum.oracle.com/repo/OracleLinux/OL8/baseos/latest/aarch64/repodata/574668d0a289a68799a6a9b598cb753aaf7466b08a3b54da6bd3a29c4253c029-primary.sqlite.bz2"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://yum.oracle.com/repo/OracleLinux/OL8/baseos/latest/aarch64/ key=RPM-GPG-KEY-oracle-ol8"
@@ -1408,66 +1408,66 @@
             "artifact": {
                 "checksum": [
                     "sha256",
-                    "e3634845e6ad140a5dc04652b1176c442e8882e7ea109ed8952cfd6bded12171"
+                    "4632ea7040c844ecb5bd6ef0f0dd352a79a6ef8723d4b04815fa09eff0ef429e"
                 ],
                 "signature_url": null,
                 "source_index_state": {
                     "data": {
                         "checksum": [
                             "sha256",
-                            "39b85cdcd473448d086f12359bb5f0bee7a74130a4f64dec530f48adbaf7ff6f"
+                            "a99f073ea6a50b0d510e2d833b44066f4e5ee17ccb5583b68a6a6d99b3e6a6e7"
                         ],
-                        "primary_url": "https://yum.oracle.com/repo/OracleLinux/OL8/UEKR7/aarch64/repodata/39b85cdcd473448d086f12359bb5f0bee7a74130a4f64dec530f48adbaf7ff6f-primary.sqlite.bz2"
+                        "primary_url": "https://yum.oracle.com/repo/OracleLinux/OL8/UEKR7/aarch64/repodata/a99f073ea6a50b0d510e2d833b44066f4e5ee17ccb5583b68a6a6d99b3e6a6e7-primary.sqlite.bz2"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://yum.oracle.com/repo/OracleLinux/OL8/UEKR7/aarch64/ key=RPM-GPG-KEY-oracle-ol8"
                 },
-                "url": "https://yum.oracle.com/repo/OracleLinux/OL8/UEKR7/aarch64/getPackage/kernel-uek-core-5.15.0-327.226.5.4.el8uek.aarch64.rpm",
-                "version": "5.15.0-327.226.5.4.el8uek"
+                "url": "https://yum.oracle.com/repo/OracleLinux/OL8/UEKR7/aarch64/getPackage/kernel-uek-core-5.15.0-327.226.5.5.el8uek.aarch64.rpm",
+                "version": "5.15.0-327.226.5.5.el8uek"
             }
         },
         "Oracle Linux 8 (UEK 7) x86_64": {
             "artifact": {
                 "checksum": [
                     "sha256",
-                    "4efe83a5f126f77e35acc194f54f89e4a22ef9af69a5926a773ae0dbffd0ae9c"
+                    "ca701d7ad9171788a709b8a398847ff44247619c0dc66c054a05f176c03e855d"
                 ],
                 "signature_url": null,
                 "source_index_state": {
                     "data": {
                         "checksum": [
                             "sha256",
-                            "1f9f3d98c3fc2ab88ab4c7454cea6b4c6b0418d1250247cd0f47949dee751052"
+                            "ae4fd1b679422bf81e271c3cf0160ae1d417e583b38b2990440ceb13692759c2"
                         ],
-                        "primary_url": "https://yum.oracle.com/repo/OracleLinux/OL8/UEKR7/x86_64/repodata/1f9f3d98c3fc2ab88ab4c7454cea6b4c6b0418d1250247cd0f47949dee751052-primary.sqlite.bz2"
+                        "primary_url": "https://yum.oracle.com/repo/OracleLinux/OL8/UEKR7/x86_64/repodata/ae4fd1b679422bf81e271c3cf0160ae1d417e583b38b2990440ceb13692759c2-primary.sqlite.bz2"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://yum.oracle.com/repo/OracleLinux/OL8/UEKR7/x86_64/ key=RPM-GPG-KEY-oracle-ol8"
                 },
-                "url": "https://yum.oracle.com/repo/OracleLinux/OL8/UEKR7/x86_64/getPackage/kernel-uek-core-5.15.0-327.226.5.4.el8uek.x86_64.rpm",
-                "version": "5.15.0-327.226.5.4.el8uek"
+                "url": "https://yum.oracle.com/repo/OracleLinux/OL8/UEKR7/x86_64/getPackage/kernel-uek-core-5.15.0-327.226.5.5.el8uek.x86_64.rpm",
+                "version": "5.15.0-327.226.5.5.el8uek"
             }
         },
         "Oracle Linux 9 (Red Hat Compatible) x86_64": {
             "artifact": {
                 "checksum": [
                     "sha256",
-                    "b65df7f8cc15b067764bef95a7642e4c2db6ac2173805d58bf04bb0b4e8d12cf"
+                    "3faca3a832653adf2fb2dacd3b66a11cedd97d970733ec350112e298aeadf539"
                 ],
                 "signature_url": null,
                 "source_index_state": {
                     "data": {
                         "checksum": [
                             "sha256",
-                            "299e42874befae1d879880c4322a6550317780b8646f6c44b252ead389452f27"
+                            "abbf4fa69a2f7780898a4909800e3abec2b46d1b23234fa040e86bebb7b87ed5"
                         ],
-                        "primary_url": "https://yum.oracle.com/repo/OracleLinux/OL9/baseos/latest/x86_64/repodata/299e42874befae1d879880c4322a6550317780b8646f6c44b252ead389452f27-primary.sqlite.bz2"
+                        "primary_url": "https://yum.oracle.com/repo/OracleLinux/OL9/baseos/latest/x86_64/repodata/abbf4fa69a2f7780898a4909800e3abec2b46d1b23234fa040e86bebb7b87ed5-primary.sqlite.bz2"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://yum.oracle.com/repo/OracleLinux/OL9/baseos/latest/x86_64/ key=RPM-GPG-KEY-oracle-ol9"
                 },
-                "url": "https://yum.oracle.com/repo/OracleLinux/OL9/baseos/latest/x86_64/getPackage/kernel-core-5.14.0-741.37.1.el9_9.x86_64.rpm",
-                "version": "5.14.0-741.37.1.el9_9"
+                "url": "https://yum.oracle.com/repo/OracleLinux/OL9/baseos/latest/x86_64/getPackage/kernel-core-5.14.0-741.38.1.el9_9.x86_64.rpm",
+                "version": "5.14.0-741.38.1.el9_9"
             }
         },
         "Oracle Linux 9 (UEK 7) aarch64": {
@@ -1481,9 +1481,9 @@
                     "data": {
                         "checksum": [
                             "sha256",
-                            "238f3a00e7a8742519099924b7a6a525adb538567b5ccf6f8090bcc340078d19"
+                            "fd1fdeb79752cedc236922853827d8b450955ef2e6a5199ddd6c3b3574b18464"
                         ],
-                        "primary_url": "https://yum.oracle.com/repo/OracleLinux/OL9/baseos/latest/aarch64/repodata/238f3a00e7a8742519099924b7a6a525adb538567b5ccf6f8090bcc340078d19-primary.sqlite.bz2"
+                        "primary_url": "https://yum.oracle.com/repo/OracleLinux/OL9/baseos/latest/aarch64/repodata/fd1fdeb79752cedc236922853827d8b450955ef2e6a5199ddd6c3b3574b18464-primary.sqlite.bz2"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://yum.oracle.com/repo/OracleLinux/OL9/baseos/latest/aarch64/ key=RPM-GPG-KEY-oracle-ol9"
@@ -1584,44 +1584,44 @@
             "artifact": {
                 "checksum": [
                     "sha256",
-                    "e062ff573f72358236c341325942005f9480adeec7281145208cb30a9c4d0573"
+                    "6fb49eab955bcce5a94df133a8e34ef68be739438f32dd2047c3b5aab88c1239"
                 ],
                 "signature_url": null,
                 "source_index_state": {
                     "data": {
                         "checksum": [
                             "sha256",
-                            "881e338350c3253dbc5247dd16faea3a13c54879f000e9f1a9f0e934babbefad"
+                            "4aa958428fee67c792292901039bf9b9974652fb9c8756716c5116ffc80ed039"
                         ],
-                        "primary_url": "https://yum.oracle.com/repo/OracleLinux/OL9/developer/UEKnext/aarch64/repodata/881e338350c3253dbc5247dd16faea3a13c54879f000e9f1a9f0e934babbefad-primary.sqlite.bz2"
+                        "primary_url": "https://yum.oracle.com/repo/OracleLinux/OL9/developer/UEKnext/aarch64/repodata/4aa958428fee67c792292901039bf9b9974652fb9c8756716c5116ffc80ed039-primary.sqlite.bz2"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://yum.oracle.com/repo/OracleLinux/OL9/developer/UEKnext/aarch64/ key=RPM-GPG-KEY-oracle-development"
                 },
-                "url": "https://yum.oracle.com/repo/OracleLinux/OL9/developer/UEKnext/aarch64/getPackage/kernel-ueknext-core-7.3.4-0.el9ueknext.aarch64.rpm",
-                "version": "7.3.4-0.el9ueknext"
+                "url": "https://yum.oracle.com/repo/OracleLinux/OL9/developer/UEKnext/aarch64/getPackage/kernel-ueknext-core-7.3.5-0.el9ueknext.aarch64.rpm",
+                "version": "7.3.5-0.el9ueknext"
             }
         },
         "Oracle Linux 9 (UEK-NEXT) x86_64": {
             "artifact": {
                 "checksum": [
                     "sha256",
-                    "066985b706c1a007bcfc0d3a2daf6adcbac4ad35335c93343de9d8b7565497f2"
+                    "8229ddd14aee1c2243ee4dfd949dde7337fedce653ef5fe5777756e22443b198"
                 ],
                 "signature_url": null,
                 "source_index_state": {
                     "data": {
                         "checksum": [
                             "sha256",
-                            "aa95d487bfced66981625d23dca300a0db026b6bb45bbf911a106bcbb16a76c1"
+                            "2e05beb1c8a4a41d5947f663d546d7644b6a7a2e4c9041f4f63f3df62b45d626"
                         ],
-                        "primary_url": "https://yum.oracle.com/repo/OracleLinux/OL9/developer/UEKnext/x86_64/repodata/aa95d487bfced66981625d23dca300a0db026b6bb45bbf911a106bcbb16a76c1-primary.sqlite.bz2"
+                        "primary_url": "https://yum.oracle.com/repo/OracleLinux/OL9/developer/UEKnext/x86_64/repodata/2e05beb1c8a4a41d5947f663d546d7644b6a7a2e4c9041f4f63f3df62b45d626-primary.sqlite.bz2"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://yum.oracle.com/repo/OracleLinux/OL9/developer/UEKnext/x86_64/ key=RPM-GPG-KEY-oracle-development"
                 },
-                "url": "https://yum.oracle.com/repo/OracleLinux/OL9/developer/UEKnext/x86_64/getPackage/kernel-ueknext-core-7.3.4-0.el9ueknext.x86_64.rpm",
-                "version": "7.3.4-0.el9ueknext"
+                "url": "https://yum.oracle.com/repo/OracleLinux/OL9/developer/UEKnext/x86_64/getPackage/kernel-ueknext-core-7.3.5-0.el9ueknext.x86_64.rpm",
+                "version": "7.3.5-0.el9ueknext"
             }
         },
         "Raspberry Pi OS 13 Trixie aarch64 - rpi-2712": {
@@ -1888,12 +1888,12 @@
                                 "version": "7.4"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.10.tar.xz",
-                                "version": "7.3.10"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.11.tar.xz",
+                                "version": "7.3.11"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.70.tar.xz",
-                                "version": "6.18.70"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.71.tar.xz",
+                                "version": "6.18.71"
                             },
                             {
                                 "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.123.tar.xz",
@@ -1940,12 +1940,12 @@
                                 "version": "7.4"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.10.tar.xz",
-                                "version": "7.3.10"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.11.tar.xz",
+                                "version": "7.3.11"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.70.tar.xz",
-                                "version": "6.18.70"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.71.tar.xz",
+                                "version": "6.18.71"
                             },
                             {
                                 "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.123.tar.xz",
@@ -1992,12 +1992,12 @@
                                 "version": "7.4"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.10.tar.xz",
-                                "version": "7.3.10"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.11.tar.xz",
+                                "version": "7.3.11"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.70.tar.xz",
-                                "version": "6.18.70"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.71.tar.xz",
+                                "version": "6.18.71"
                             },
                             {
                                 "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.123.tar.xz",
@@ -2044,12 +2044,12 @@
                                 "version": "7.4"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.10.tar.xz",
-                                "version": "7.3.10"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.11.tar.xz",
+                                "version": "7.3.11"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.70.tar.xz",
-                                "version": "6.18.70"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.71.tar.xz",
+                                "version": "6.18.71"
                             },
                             {
                                 "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.123.tar.xz",
@@ -2128,12 +2128,12 @@
                                 "version": "7.4"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.10.tar.xz",
-                                "version": "7.3.10"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.11.tar.xz",
+                                "version": "7.3.11"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.70.tar.xz",
-                                "version": "6.18.70"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.71.tar.xz",
+                                "version": "6.18.71"
                             },
                             {
                                 "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.123.tar.xz",
@@ -2180,12 +2180,12 @@
                                 "version": "7.4"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.10.tar.xz",
-                                "version": "7.3.10"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.11.tar.xz",
+                                "version": "7.3.11"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.70.tar.xz",
-                                "version": "6.18.70"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.71.tar.xz",
+                                "version": "6.18.71"
                             },
                             {
                                 "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.123.tar.xz",
@@ -2232,12 +2232,12 @@
                                 "version": "7.4"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.10.tar.xz",
-                                "version": "7.3.10"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.11.tar.xz",
+                                "version": "7.3.11"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.70.tar.xz",
-                                "version": "6.18.70"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.71.tar.xz",
+                                "version": "6.18.71"
                             },
                             {
                                 "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.123.tar.xz",
@@ -2284,12 +2284,12 @@
                                 "version": "7.4"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.10.tar.xz",
-                                "version": "7.3.10"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.11.tar.xz",
+                                "version": "7.3.11"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.70.tar.xz",
-                                "version": "6.18.70"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.71.tar.xz",
+                                "version": "6.18.71"
                             },
                             {
                                 "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.123.tar.xz",
@@ -2327,7 +2327,7 @@
         "Upstream Default 6.18 aarch64": {
             "artifact": {
                 "checksum": null,
-                "signature_url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.70.tar.sign",
+                "signature_url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.71.tar.sign",
                 "source_index_state": {
                     "data": {
                         "kernels": [
@@ -2336,12 +2336,12 @@
                                 "version": "7.4"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.10.tar.xz",
-                                "version": "7.3.10"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.11.tar.xz",
+                                "version": "7.3.11"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.70.tar.xz",
-                                "version": "6.18.70"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.71.tar.xz",
+                                "version": "6.18.71"
                             },
                             {
                                 "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.123.tar.xz",
@@ -2372,14 +2372,14 @@
                     "kind": "kconfigs.upstream.UpstreamIndex",
                     "uid": "https://www.kernel.org/feeds/kdist.xml"
                 },
-                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.70.tar.xz",
-                "version": "6.18.70"
+                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.71.tar.xz",
+                "version": "6.18.71"
             }
         },
         "Upstream Default 6.18 x86_64": {
             "artifact": {
                 "checksum": null,
-                "signature_url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.70.tar.sign",
+                "signature_url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.71.tar.sign",
                 "source_index_state": {
                     "data": {
                         "kernels": [
@@ -2388,12 +2388,12 @@
                                 "version": "7.4"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.10.tar.xz",
-                                "version": "7.3.10"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.11.tar.xz",
+                                "version": "7.3.11"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.70.tar.xz",
-                                "version": "6.18.70"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.71.tar.xz",
+                                "version": "6.18.71"
                             },
                             {
                                 "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.123.tar.xz",
@@ -2424,8 +2424,8 @@
                     "kind": "kconfigs.upstream.UpstreamIndex",
                     "uid": "https://www.kernel.org/feeds/kdist.xml"
                 },
-                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.70.tar.xz",
-                "version": "6.18.70"
+                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.71.tar.xz",
+                "version": "6.18.71"
             }
         },
         "Upstream Default 6.6 aarch64": {
@@ -2440,12 +2440,12 @@
                                 "version": "7.4"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.10.tar.xz",
-                                "version": "7.3.10"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.11.tar.xz",
+                                "version": "7.3.11"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.70.tar.xz",
-                                "version": "6.18.70"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.71.tar.xz",
+                                "version": "6.18.71"
                             },
                             {
                                 "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.123.tar.xz",
@@ -2492,12 +2492,12 @@
                                 "version": "7.4"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.10.tar.xz",
-                                "version": "7.3.10"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.11.tar.xz",
+                                "version": "7.3.11"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.70.tar.xz",
-                                "version": "6.18.70"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.71.tar.xz",
+                                "version": "6.18.71"
                             },
                             {
                                 "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.123.tar.xz",
@@ -2535,7 +2535,7 @@
         "Upstream Default 7.3 aarch64": {
             "artifact": {
                 "checksum": null,
-                "signature_url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.10.tar.sign",
+                "signature_url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.11.tar.sign",
                 "source_index_state": {
                     "data": {
                         "kernels": [
@@ -2544,12 +2544,12 @@
                                 "version": "7.4"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.10.tar.xz",
-                                "version": "7.3.10"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.11.tar.xz",
+                                "version": "7.3.11"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.70.tar.xz",
-                                "version": "6.18.70"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.71.tar.xz",
+                                "version": "6.18.71"
                             },
                             {
                                 "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.123.tar.xz",
@@ -2580,14 +2580,14 @@
                     "kind": "kconfigs.upstream.UpstreamIndex",
                     "uid": "https://www.kernel.org/feeds/kdist.xml"
                 },
-                "url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.10.tar.xz",
-                "version": "7.3.10"
+                "url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.11.tar.xz",
+                "version": "7.3.11"
             }
         },
         "Upstream Default 7.3 x86_64": {
             "artifact": {
                 "checksum": null,
-                "signature_url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.10.tar.sign",
+                "signature_url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.11.tar.sign",
                 "source_index_state": {
                     "data": {
                         "kernels": [
@@ -2596,12 +2596,12 @@
                                 "version": "7.4"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.10.tar.xz",
-                                "version": "7.3.10"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.11.tar.xz",
+                                "version": "7.3.11"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.70.tar.xz",
-                                "version": "6.18.70"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.71.tar.xz",
+                                "version": "6.18.71"
                             },
                             {
                                 "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.123.tar.xz",
@@ -2632,8 +2632,8 @@
                     "kind": "kconfigs.upstream.UpstreamIndex",
                     "uid": "https://www.kernel.org/feeds/kdist.xml"
                 },
-                "url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.10.tar.xz",
-                "version": "7.3.10"
+                "url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.11.tar.xz",
+                "version": "7.3.11"
             }
         },
         "Upstream Default 7.4 aarch64": {
@@ -2648,12 +2648,12 @@
                                 "version": "7.4"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.10.tar.xz",
-                                "version": "7.3.10"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.11.tar.xz",
+                                "version": "7.3.11"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.70.tar.xz",
-                                "version": "6.18.70"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.71.tar.xz",
+                                "version": "6.18.71"
                             },
                             {
                                 "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.123.tar.xz",
@@ -2700,12 +2700,12 @@
                                 "version": "7.4"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.10.tar.xz",
-                                "version": "7.3.10"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.11.tar.xz",
+                                "version": "7.3.11"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.70.tar.xz",
-                                "version": "6.18.70"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.71.tar.xz",
+                                "version": "6.18.71"
                             },
                             {
                                 "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.123.tar.xz",
@@ -2832,44 +2832,44 @@
             "artifact": {
                 "checksum": [
                     "sha512",
-                    "971e53e1301f47d8e68c777c8857a54ee4a973c3af384f08b2da39ff102828b838c99811004d012ae35cc330e9dcc2949322ca4feb1b39730843e528a52cd5dd"
+                    "6957b1b99b16e1ac64bd78fb5c186276ad0e63f4750e40925e86d4c6a21d26a798e304a8c4045f26144e80c6b79fa0bc506e2a91571ad87557a59140a918954f"
                 ],
                 "signature_url": null,
                 "source_index_state": {
                     "data": {
                         "checksum": [
                             "sha512",
-                            "05564d00ffd9012c6e173236e849b4ac96b46cd797685ddc2075c8d5ffd491ee2a472434e209b1627f05a66a4b9730032866fca9420d5b6141d89de252522e0a"
+                            "27509e01bd2b695ec65f1dd60783eaee3b36982ecc6928e4a6b44ceabe6c3037fd2eff9be1d46b7a73d06740f0a1894edf187eb6cde9bc3e9ceced0cb634bc34"
                         ],
-                        "primary_url": "https://download.opensuse.org/ports/aarch64/tumbleweed/repo/oss/aarch64/repodata/05564d00ffd9012c6e173236e849b4ac96b46cd797685ddc2075c8d5ffd491ee2a472434e209b1627f05a66a4b9730032866fca9420d5b6141d89de252522e0a-primary.xml.zst"
+                        "primary_url": "https://download.opensuse.org/ports/aarch64/tumbleweed/repo/oss/aarch64/repodata/27509e01bd2b695ec65f1dd60783eaee3b36982ecc6928e4a6b44ceabe6c3037fd2eff9be1d46b7a73d06740f0a1894edf187eb6cde9bc3e9ceced0cb634bc34-primary.xml.zst"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://download.opensuse.org/ports/aarch64/tumbleweed/repo/oss/aarch64/ key=RPM-GPG-KEY-opensuse-tw"
                 },
-                "url": "https://download.opensuse.org/ports/aarch64/tumbleweed/repo/oss/aarch64/../aarch64/kernel-default-7.3.8-1.1.aarch64.rpm",
-                "version": "7.3.8-1.1"
+                "url": "https://download.opensuse.org/ports/aarch64/tumbleweed/repo/oss/aarch64/../aarch64/kernel-default-7.3.9-1.1.aarch64.rpm",
+                "version": "7.3.9-1.1"
             }
         },
         "openSUSE Tumbleweed ppc64le": {
             "artifact": {
                 "checksum": [
                     "sha512",
-                    "aa9a0175a3cf8dda3409f692ca00f2dbcefdf8687e89159de1f361d39a01fee4b4ecc484206e2de8f4a70fa2fdf9c2c1c922d479c3b4695cce5483ef0b747dd2"
+                    "3e7866bae6d44a16fd0a25a1599127ae37b8764c45ea4e3c4290d36a03d5baea4bb036b20c19878960d839e980d501e891a1453e484b404079bff528ecf18952"
                 ],
                 "signature_url": null,
                 "source_index_state": {
                     "data": {
                         "checksum": [
                             "sha512",
-                            "ec1d897d9cd34f663dcc7a47c01b89ef9d914a914b6883cdd811d9fcf938c260cd12eda04626e74f9b0d3b712920f3f3239db239dabbd9e22a8f729c5cef361c"
+                            "78a96f83c299a1541e89999e616e548f516f7beea3d85258d83bfddbdf7a3263d64c89d4d47744f046f18d0a858dce24b373b22e2f1f9219ed8a43c6580073bc"
                         ],
-                        "primary_url": "https://download.opensuse.org/ports/ppc/tumbleweed/repo/oss/repodata/ec1d897d9cd34f663dcc7a47c01b89ef9d914a914b6883cdd811d9fcf938c260cd12eda04626e74f9b0d3b712920f3f3239db239dabbd9e22a8f729c5cef361c-primary.xml.zst"
+                        "primary_url": "https://download.opensuse.org/ports/ppc/tumbleweed/repo/oss/repodata/78a96f83c299a1541e89999e616e548f516f7beea3d85258d83bfddbdf7a3263d64c89d4d47744f046f18d0a858dce24b373b22e2f1f9219ed8a43c6580073bc-primary.xml.zst"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://download.opensuse.org/ports/ppc/tumbleweed/repo/oss/ key=RPM-GPG-KEY-opensuse-tw"
                 },
-                "url": "https://download.opensuse.org/ports/ppc/tumbleweed/repo/oss/ppc64le/kernel-default-7.2.11-1.1.ppc64le.rpm",
-                "version": "7.2.11-1.1"
+                "url": "https://download.opensuse.org/ports/ppc/tumbleweed/repo/oss/ppc64le/kernel-default-7.3.9-1.1.ppc64le.rpm",
+                "version": "7.3.9-1.1"
             }
         },
         "openSUSE Tumbleweed riscv64": {
@@ -2920,22 +2920,22 @@
             "artifact": {
                 "checksum": [
                     "sha512",
-                    "55f53b34e685f919d936bc2e2900d49a4e599a0bcf88bcbe0348898955c30c6417da9dec8f16540eaa398de4a193449e4599268dc2e46c3fce987b841c4a89a3"
+                    "efdcb616a5e43d5fab5ca55c75e9971e461d21077b5ef7a9bb2a26934be2d6257c6fbd71b8d2820856bb1abb34c3977fa0df37628ba8700ba63880974c57af00"
                 ],
                 "signature_url": null,
                 "source_index_state": {
                     "data": {
                         "checksum": [
                             "sha512",
-                            "cc2c6787c291b48f3cb2ac17792439cc87d3cecf21a01002e91434449d42013463a2d6b865fd2c6ad322439b29d51dfe4c23df600cd9a6c9f4c70bd0cc893958"
+                            "3703bc8cb309e0dcadaa1fc0d6f6040e625ef4b03a4764758e39582ad14b7c870060d0ee4dfc32fd45ef1e7c1e3e095cf45fd856f429d5e60c9bab9849932cd1"
                         ],
-                        "primary_url": "https://download.opensuse.org/tumbleweed/repo/oss/repodata/cc2c6787c291b48f3cb2ac17792439cc87d3cecf21a01002e91434449d42013463a2d6b865fd2c6ad322439b29d51dfe4c23df600cd9a6c9f4c70bd0cc893958-primary.xml.zst"
+                        "primary_url": "https://download.opensuse.org/tumbleweed/repo/oss/repodata/3703bc8cb309e0dcadaa1fc0d6f6040e625ef4b03a4764758e39582ad14b7c870060d0ee4dfc32fd45ef1e7c1e3e095cf45fd856f429d5e60c9bab9849932cd1-primary.xml.zst"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://download.opensuse.org/tumbleweed/repo/oss/ key=RPM-GPG-KEY-opensuse-tw"
                 },
-                "url": "https://download.opensuse.org/tumbleweed/repo/oss/x86_64/kernel-default-7.3.9-1.1.x86_64.rpm",
-                "version": "7.3.9-1.1"
+                "url": "https://download.opensuse.org/tumbleweed/repo/oss/x86_64/kernel-default-7.3.10-1.1.x86_64.rpm",
+                "version": "7.3.10-1.1"
             }
         }
     }
