@@ -385,16 +385,16 @@
                 "source_index_state": {
                     "data": {
                         "month": 12,
-                        "revision": 8,
-                        "url": "https://dl.google.com/android/gki/gki-certified-boot-android16-6.12-2026-12_r8.zip",
-                        "version": "2026-12_r8",
+                        "revision": 9,
+                        "url": "https://dl.google.com/android/gki/gki-certified-boot-android16-6.12-2026-12_r9.zip",
+                        "version": "2026-12_r9",
                         "year": 2026
                     },
                     "kind": "kconfigs.android.AndroidGkiIndex",
                     "uid": "https://source.android.com/docs/core/architecture/kernel/gki-android16-6_12-release-builds"
                 },
-                "url": "https://dl.google.com/android/gki/gki-certified-boot-android16-6.12-2026-12_r8.zip",
-                "version": "2026-12_r8"
+                "url": "https://dl.google.com/android/gki/gki-certified-boot-android16-6.12-2026-12_r9.zip",
+                "version": "2026-12_r9"
             }
         },
         "Android 17 (6.18) aarch64": {
@@ -404,36 +404,36 @@
                 "source_index_state": {
                     "data": {
                         "month": 12,
-                        "revision": 4,
-                        "url": "https://dl.google.com/android/gki/gki-certified-boot-android17-6.18-2026-12_r4.zip",
-                        "version": "2026-12_r4",
+                        "revision": 6,
+                        "url": "https://dl.google.com/android/gki/gki-certified-boot-android17-6.18-2026-12_r6.zip",
+                        "version": "2026-12_r6",
                         "year": 2026
                     },
                     "kind": "kconfigs.android.AndroidGkiIndex",
                     "uid": "https://source.android.com/docs/core/architecture/kernel/gki-android17-6_18-release-builds"
                 },
-                "url": "https://dl.google.com/android/gki/gki-certified-boot-android17-6.18-2026-12_r4.zip",
-                "version": "2026-12_r4"
+                "url": "https://dl.google.com/android/gki/gki-certified-boot-android17-6.18-2026-12_r6.zip",
+                "version": "2026-12_r6"
             }
         },
         "Arch x86_64": {
             "artifact": {
                 "checksum": [
                     "sha256",
-                    "368a7a8b2128e02acb16350aa2b68f4c359f31a94dbe062a8cdcc08908f7afbd"
+                    "f0d6617ecb648e7ed680cf1d3d0e3e16d840e5dcb5020ea60564013f20294e70"
                 ],
-                "signature_url": "https://geo.mirror.pkgbuild.com/core/os/x86_64/linux-7.3.9.arch1-1-x86_64.pkg.tar.zst.sig",
+                "signature_url": "https://geo.mirror.pkgbuild.com/core/os/x86_64/linux-7.3.10.arch1-1-x86_64.pkg.tar.zst.sig",
                 "source_index_state": {
                     "data": {
                         "db_url": "https://geo.mirror.pkgbuild.com/core/os/x86_64/core.db.tar.gz",
-                        "etag": "\"6b2bd0cd-2015f\"",
-                        "last_modified": "Wed, 23 Dec 2026 13:46:53 GMT"
+                        "etag": "\"6b2cf092-20136\"",
+                        "last_modified": "Thu, 24 Dec 2026 10:14:42 GMT"
                     },
                     "kind": "kconfigs.pacman.PacmanIndex",
                     "uid": "https://geo.mirror.pkgbuild.com/core/os/x86_64/ repo=core"
                 },
-                "url": "https://geo.mirror.pkgbuild.com/core/os/x86_64/linux-7.3.9.arch1-1-x86_64.pkg.tar.zst",
-                "version": "7.3.9.arch1-1"
+                "url": "https://geo.mirror.pkgbuild.com/core/os/x86_64/linux-7.3.10.arch1-1-x86_64.pkg.tar.zst",
+                "version": "7.3.10.arch1-1"
             }
         },
         "CentOS 10 Stream aarch64": {
@@ -843,7 +843,7 @@
                     "data": {
                         "checksum": [
                             "sha256",
-                            "c8aff3148a73577d4b0f9989d55ea53fba941f4ebbb00978baad6edb72c72eb9"
+                            "c147bbaade00d4b2068726cbc0f3569d84c0b64bab08de11acbe8a17c34d6f6c"
                         ],
                         "packages_path": "main/binary-arm64/Packages.xz"
                     },
@@ -865,7 +865,7 @@
                     "data": {
                         "checksum": [
                             "sha256",
-                            "90c7f09c84858ad45c3aa3e5dbaf9f9c1ffcc2933725d1a9b48d52278fa53e0a"
+                            "68414b86be336f5b7069cbc3cec638f58d14a04097e2ee4ab67cae69123d1ab3"
                         ],
                         "packages_path": "main/binary-amd64/Packages.xz"
                     },
@@ -1034,44 +1034,44 @@
             "artifact": {
                 "checksum": [
                     "sha256",
-                    "335ccdb4a4b5886b6254b6557ae136b7dfc7c9cdba1c4cd017f2380e98dd19f2"
+                    "52eb8d48910be8ce6bab2ea9c184c1df274d103a9fd9cead0b19b4d97015174f"
                 ],
                 "signature_url": null,
                 "source_index_state": {
                     "data": {
                         "checksum": [
                             "sha256",
-                            "71571ed1473e2e5442c129a8fbb6f31f9550b531910088e6791b9d8fd81a5e8f"
+                            "c103586d9bbcc0a0ddcf4e403bf81e5f341a40faf8b2d7291dbb2bb552ceda99"
                         ],
-                        "primary_url": "https://dl.fedoraproject.org/pub/fedora/linux/development/rawhide/Everything/aarch64/os/repodata/71571ed1473e2e5442c129a8fbb6f31f9550b531910088e6791b9d8fd81a5e8f-primary.sqlite.zst"
+                        "primary_url": "https://dl.fedoraproject.org/pub/fedora/linux/development/rawhide/Everything/aarch64/os/repodata/c103586d9bbcc0a0ddcf4e403bf81e5f341a40faf8b2d7291dbb2bb552ceda99-primary.sqlite.zst"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://dl.fedoraproject.org/pub/fedora/linux/development/rawhide/Everything/aarch64/os/ key=RPM-GPG-KEY-fedora-46-primary"
                 },
-                "url": "https://dl.fedoraproject.org/pub/fedora/linux/development/rawhide/Everything/aarch64/os/Packages/k/kernel-core-7.5.0-0.rc0.261221g64d0b2eb8742.60.fc46.aarch64.rpm",
-                "version": "7.5.0-0.rc0.261221g64d0b2eb8742.60.fc46"
+                "url": "https://dl.fedoraproject.org/pub/fedora/linux/development/rawhide/Everything/aarch64/os/Packages/k/kernel-core-7.5.0-0.rc0.261223g204d9a62039b.1.fc46.aarch64.rpm",
+                "version": "7.5.0-0.rc0.261223g204d9a62039b.1.fc46"
             }
         },
         "Fedora Rawhide x86_64": {
             "artifact": {
                 "checksum": [
                     "sha256",
-                    "debd09f016f5e39ab7260d76534c39ab13f46b0e2e09a8d342eef4a280a5b08e"
+                    "9a7d5ee6b065812666823d1fa407fdab70afadf1a01cca9ed4f016dc2c2050a9"
                 ],
                 "signature_url": null,
                 "source_index_state": {
                     "data": {
                         "checksum": [
                             "sha256",
-                            "cb4334cfb20a161d6a4d52defbadddda02a516cacdfa4fd3895f4a68e0801dac"
+                            "e657f128d1067ddef0b69675e7398eea0cb362a7a192989bde15d8e6e982a266"
                         ],
-                        "primary_url": "https://dl.fedoraproject.org/pub/fedora/linux/development/rawhide/Everything/x86_64/os/repodata/cb4334cfb20a161d6a4d52defbadddda02a516cacdfa4fd3895f4a68e0801dac-primary.sqlite.zst"
+                        "primary_url": "https://dl.fedoraproject.org/pub/fedora/linux/development/rawhide/Everything/x86_64/os/repodata/e657f128d1067ddef0b69675e7398eea0cb362a7a192989bde15d8e6e982a266-primary.sqlite.zst"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://dl.fedoraproject.org/pub/fedora/linux/development/rawhide/Everything/x86_64/os/ key=RPM-GPG-KEY-fedora-46-primary"
                 },
-                "url": "https://dl.fedoraproject.org/pub/fedora/linux/development/rawhide/Everything/x86_64/os/Packages/k/kernel-core-7.5.0-0.rc0.261221g64d0b2eb8742.60.fc46.x86_64.rpm",
-                "version": "7.5.0-0.rc0.261221g64d0b2eb8742.60.fc46"
+                "url": "https://dl.fedoraproject.org/pub/fedora/linux/development/rawhide/Everything/x86_64/os/Packages/k/kernel-core-7.5.0-0.rc0.261223g204d9a62039b.1.fc46.x86_64.rpm",
+                "version": "7.5.0-0.rc0.261223g204d9a62039b.1.fc46"
             }
         },
         "Oracle Linux 10 (Red Hat Compatible) x86_64": {
@@ -1085,9 +1085,9 @@
                     "data": {
                         "checksum": [
                             "sha256",
-                            "a364d603d1465b4913c2b38a8f5b3107d70d5ba8290bb00d05029e4b17feb8d5"
+                            "63358e5defaa191d4fa038f9c46090bd97c12bdd1827cc27b11c04224325fee5"
                         ],
-                        "primary_url": "https://yum.oracle.com/repo/OracleLinux/OL10/baseos/latest/x86_64/repodata/a364d603d1465b4913c2b38a8f5b3107d70d5ba8290bb00d05029e4b17feb8d5-primary.sqlite.bz2"
+                        "primary_url": "https://yum.oracle.com/repo/OracleLinux/OL10/baseos/latest/x86_64/repodata/63358e5defaa191d4fa038f9c46090bd97c12bdd1827cc27b11c04224325fee5-primary.sqlite.bz2"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://yum.oracle.com/repo/OracleLinux/OL10/baseos/latest/x86_64/ key=RPM-GPG-KEY-oracle-ol10"
@@ -1166,44 +1166,44 @@
             "artifact": {
                 "checksum": [
                     "sha256",
-                    "a48ed24aa303773c29760f8f1af943b0bf33e938074a529e3c4280e766c03fc4"
+                    "086a2da60a2ffc7eb7864dceb191aabb019dc2aaaff767c56de14abcafc643e2"
                 ],
                 "signature_url": null,
                 "source_index_state": {
                     "data": {
                         "checksum": [
                             "sha256",
-                            "cce5824eb5e7ec8190cf77a1d47af2af654b5aac1f20286765db6260726be8bb"
+                            "7a5c907df89f3978d43f7c0424a628aeb0617e1e5c3a2c6ab68a9a2b85d9a4ff"
                         ],
-                        "primary_url": "https://yum.oracle.com/repo/OracleLinux/OL10/developer/UEKnext/aarch64/repodata/cce5824eb5e7ec8190cf77a1d47af2af654b5aac1f20286765db6260726be8bb-primary.sqlite.bz2"
+                        "primary_url": "https://yum.oracle.com/repo/OracleLinux/OL10/developer/UEKnext/aarch64/repodata/7a5c907df89f3978d43f7c0424a628aeb0617e1e5c3a2c6ab68a9a2b85d9a4ff-primary.sqlite.bz2"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://yum.oracle.com/repo/OracleLinux/OL10/developer/UEKnext/aarch64/ key=RPM-GPG-KEY-oracle-development"
                 },
-                "url": "https://yum.oracle.com/repo/OracleLinux/OL10/developer/UEKnext/aarch64/getPackage/kernel-ueknext-core-7.3.5-0.el10ueknext.aarch64.rpm",
-                "version": "7.3.5-0.el10ueknext"
+                "url": "https://yum.oracle.com/repo/OracleLinux/OL10/developer/UEKnext/aarch64/getPackage/kernel-ueknext-core-7.3.6-0.el10ueknext.aarch64.rpm",
+                "version": "7.3.6-0.el10ueknext"
             }
         },
         "Oracle Linux 10 (UEK-NEXT) x86_64": {
             "artifact": {
                 "checksum": [
                     "sha256",
-                    "da7bd080719843b0c592677db58bfaa4c4cc91772946f8efff911992c745d549"
+                    "bb4bf3beb4052b8e31d8843feb30dd9c59afac106de6e307aa399a8e8b1e0d60"
                 ],
                 "signature_url": null,
                 "source_index_state": {
                     "data": {
                         "checksum": [
                             "sha256",
-                            "b118f0cfb3ca8e51e9dcd72e18ca82cfa8d7f17d21c76f858033a8a8b6db2e0e"
+                            "b456f103a75893c19be1bf9f708b587a93858e99550c8a5866ec2f924ff308cf"
                         ],
-                        "primary_url": "https://yum.oracle.com/repo/OracleLinux/OL10/developer/UEKnext/x86_64/repodata/b118f0cfb3ca8e51e9dcd72e18ca82cfa8d7f17d21c76f858033a8a8b6db2e0e-primary.sqlite.bz2"
+                        "primary_url": "https://yum.oracle.com/repo/OracleLinux/OL10/developer/UEKnext/x86_64/repodata/b456f103a75893c19be1bf9f708b587a93858e99550c8a5866ec2f924ff308cf-primary.sqlite.bz2"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://yum.oracle.com/repo/OracleLinux/OL10/developer/UEKnext/x86_64/ key=RPM-GPG-KEY-oracle-development"
                 },
-                "url": "https://yum.oracle.com/repo/OracleLinux/OL10/developer/UEKnext/x86_64/getPackage/kernel-ueknext-core-7.3.5-0.el10ueknext.x86_64.rpm",
-                "version": "7.3.5-0.el10ueknext"
+                "url": "https://yum.oracle.com/repo/OracleLinux/OL10/developer/UEKnext/x86_64/getPackage/kernel-ueknext-core-7.3.6-0.el10ueknext.x86_64.rpm",
+                "version": "7.3.6-0.el10ueknext"
             }
         },
         "Oracle Linux 7 (Red Hat Compatible) x86_64": {
@@ -1349,9 +1349,9 @@
                     "data": {
                         "checksum": [
                             "sha256",
-                            "e3dd74d6e5e58192683dccc488a0f7e782df9e8bfb91d759ba79c4492b4d9ae0"
+                            "019f967d15fdada25c86c5de93c078f80e7e8ca073a369c38681e25d8d28ad16"
                         ],
-                        "primary_url": "https://yum.oracle.com/repo/OracleLinux/OL8/baseos/latest/x86_64/repodata/e3dd74d6e5e58192683dccc488a0f7e782df9e8bfb91d759ba79c4492b4d9ae0-primary.sqlite.bz2"
+                        "primary_url": "https://yum.oracle.com/repo/OracleLinux/OL8/baseos/latest/x86_64/repodata/019f967d15fdada25c86c5de93c078f80e7e8ca073a369c38681e25d8d28ad16-primary.sqlite.bz2"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://yum.oracle.com/repo/OracleLinux/OL8/baseos/latest/x86_64/ key=RPM-GPG-KEY-oracle-ol8"
@@ -1371,9 +1371,9 @@
                     "data": {
                         "checksum": [
                             "sha256",
-                            "574668d0a289a68799a6a9b598cb753aaf7466b08a3b54da6bd3a29c4253c029"
+                            "2c5c7f3dbe785223c6ba4f11d970426e808d9a34bd0ae83895154b32f95b957e"
                         ],
-                        "primary_url": "https://yum.oracle.com/repo/OracleLinux/OL8/baseos/latest/aarch64/repodata/574668d0a289a68799a6a9b598cb753aaf7466b08a3b54da6bd3a29c4253c029-primary.sqlite.bz2"
+                        "primary_url": "https://yum.oracle.com/repo/OracleLinux/OL8/baseos/latest/aarch64/repodata/2c5c7f3dbe785223c6ba4f11d970426e808d9a34bd0ae83895154b32f95b957e-primary.sqlite.bz2"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://yum.oracle.com/repo/OracleLinux/OL8/baseos/latest/aarch64/ key=RPM-GPG-KEY-oracle-ol8"
@@ -1459,9 +1459,9 @@
                     "data": {
                         "checksum": [
                             "sha256",
-                            "abbf4fa69a2f7780898a4909800e3abec2b46d1b23234fa040e86bebb7b87ed5"
+                            "315d52c48acbb7a8b4531217c8effd6d42c64c6179344ea3d7806cdfd01a06ed"
                         ],
-                        "primary_url": "https://yum.oracle.com/repo/OracleLinux/OL9/baseos/latest/x86_64/repodata/abbf4fa69a2f7780898a4909800e3abec2b46d1b23234fa040e86bebb7b87ed5-primary.sqlite.bz2"
+                        "primary_url": "https://yum.oracle.com/repo/OracleLinux/OL9/baseos/latest/x86_64/repodata/315d52c48acbb7a8b4531217c8effd6d42c64c6179344ea3d7806cdfd01a06ed-primary.sqlite.bz2"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://yum.oracle.com/repo/OracleLinux/OL9/baseos/latest/x86_64/ key=RPM-GPG-KEY-oracle-ol9"
@@ -1481,9 +1481,9 @@
                     "data": {
                         "checksum": [
                             "sha256",
-                            "fd1fdeb79752cedc236922853827d8b450955ef2e6a5199ddd6c3b3574b18464"
+                            "85f5c4a0cd75d7d8ec13eeaed06a0d1572addf66f0c636a866220c66668094cc"
                         ],
-                        "primary_url": "https://yum.oracle.com/repo/OracleLinux/OL9/baseos/latest/aarch64/repodata/fd1fdeb79752cedc236922853827d8b450955ef2e6a5199ddd6c3b3574b18464-primary.sqlite.bz2"
+                        "primary_url": "https://yum.oracle.com/repo/OracleLinux/OL9/baseos/latest/aarch64/repodata/85f5c4a0cd75d7d8ec13eeaed06a0d1572addf66f0c636a866220c66668094cc-primary.sqlite.bz2"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://yum.oracle.com/repo/OracleLinux/OL9/baseos/latest/aarch64/ key=RPM-GPG-KEY-oracle-ol9"
@@ -1584,44 +1584,44 @@
             "artifact": {
                 "checksum": [
                     "sha256",
-                    "6fb49eab955bcce5a94df133a8e34ef68be739438f32dd2047c3b5aab88c1239"
+                    "4271d3a074fd67900f3b727aa4d0f30ef6632f2d5491147d17214e044d847745"
                 ],
                 "signature_url": null,
                 "source_index_state": {
                     "data": {
                         "checksum": [
                             "sha256",
-                            "4aa958428fee67c792292901039bf9b9974652fb9c8756716c5116ffc80ed039"
+                            "6046041a67b06d4c7b53082ef13c9ee4f763accf6b2363d74f0647cc07bd5ca2"
                         ],
-                        "primary_url": "https://yum.oracle.com/repo/OracleLinux/OL9/developer/UEKnext/aarch64/repodata/4aa958428fee67c792292901039bf9b9974652fb9c8756716c5116ffc80ed039-primary.sqlite.bz2"
+                        "primary_url": "https://yum.oracle.com/repo/OracleLinux/OL9/developer/UEKnext/aarch64/repodata/6046041a67b06d4c7b53082ef13c9ee4f763accf6b2363d74f0647cc07bd5ca2-primary.sqlite.bz2"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://yum.oracle.com/repo/OracleLinux/OL9/developer/UEKnext/aarch64/ key=RPM-GPG-KEY-oracle-development"
                 },
-                "url": "https://yum.oracle.com/repo/OracleLinux/OL9/developer/UEKnext/aarch64/getPackage/kernel-ueknext-core-7.3.5-0.el9ueknext.aarch64.rpm",
-                "version": "7.3.5-0.el9ueknext"
+                "url": "https://yum.oracle.com/repo/OracleLinux/OL9/developer/UEKnext/aarch64/getPackage/kernel-ueknext-core-7.3.6-0.el9ueknext.aarch64.rpm",
+                "version": "7.3.6-0.el9ueknext"
             }
         },
         "Oracle Linux 9 (UEK-NEXT) x86_64": {
             "artifact": {
                 "checksum": [
                     "sha256",
-                    "8229ddd14aee1c2243ee4dfd949dde7337fedce653ef5fe5777756e22443b198"
+                    "aaf470379a4b944ae469e853a629a906dbc9e5e252eea6409e57fda4d9e579c8"
                 ],
                 "signature_url": null,
                 "source_index_state": {
                     "data": {
                         "checksum": [
                             "sha256",
-                            "2e05beb1c8a4a41d5947f663d546d7644b6a7a2e4c9041f4f63f3df62b45d626"
+                            "a6eb5880a6480cd7fc55cdf2b4422250641aa8d928eb27eb49d8b9b570cf07eb"
                         ],
-                        "primary_url": "https://yum.oracle.com/repo/OracleLinux/OL9/developer/UEKnext/x86_64/repodata/2e05beb1c8a4a41d5947f663d546d7644b6a7a2e4c9041f4f63f3df62b45d626-primary.sqlite.bz2"
+                        "primary_url": "https://yum.oracle.com/repo/OracleLinux/OL9/developer/UEKnext/x86_64/repodata/a6eb5880a6480cd7fc55cdf2b4422250641aa8d928eb27eb49d8b9b570cf07eb-primary.sqlite.bz2"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://yum.oracle.com/repo/OracleLinux/OL9/developer/UEKnext/x86_64/ key=RPM-GPG-KEY-oracle-development"
                 },
-                "url": "https://yum.oracle.com/repo/OracleLinux/OL9/developer/UEKnext/x86_64/getPackage/kernel-ueknext-core-7.3.5-0.el9ueknext.x86_64.rpm",
-                "version": "7.3.5-0.el9ueknext"
+                "url": "https://yum.oracle.com/repo/OracleLinux/OL9/developer/UEKnext/x86_64/getPackage/kernel-ueknext-core-7.3.6-0.el9ueknext.x86_64.rpm",
+                "version": "7.3.6-0.el9ueknext"
             }
         },
         "Raspberry Pi OS 13 Trixie aarch64 - rpi-2712": {
@@ -2927,9 +2927,9 @@
                     "data": {
                         "checksum": [
                             "sha512",
-                            "3703bc8cb309e0dcadaa1fc0d6f6040e625ef4b03a4764758e39582ad14b7c870060d0ee4dfc32fd45ef1e7c1e3e095cf45fd856f429d5e60c9bab9849932cd1"
+                            "531424b08c338123446a5ca8233bb923fe9a00538defaea904dec831758e9b1bf24662a159f3ec9dadd1dd949a838b16a49fe28b1dbb15aa6db38d2f72a7c940"
                         ],
-                        "primary_url": "https://download.opensuse.org/tumbleweed/repo/oss/repodata/3703bc8cb309e0dcadaa1fc0d6f6040e625ef4b03a4764758e39582ad14b7c870060d0ee4dfc32fd45ef1e7c1e3e095cf45fd856f429d5e60c9bab9849932cd1-primary.xml.zst"
+                        "primary_url": "https://download.opensuse.org/tumbleweed/repo/oss/repodata/531424b08c338123446a5ca8233bb923fe9a00538defaea904dec831758e9b1bf24662a159f3ec9dadd1dd949a838b16a49fe28b1dbb15aa6db38d2f72a7c940-primary.xml.zst"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://download.opensuse.org/tumbleweed/repo/oss/ key=RPM-GPG-KEY-opensuse-tw"

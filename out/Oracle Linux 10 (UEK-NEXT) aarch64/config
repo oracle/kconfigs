@@ -1,6 +1,6 @@
 #
 # Automatically generated file; DO NOT EDIT.
-# Linux/arm64 7.3.5-0.el10ueknext.aarch64 Kernel Configuration
+# Linux/arm64 7.3.6-0.el10ueknext.aarch64 Kernel Configuration
 #
 CONFIG_CC_VERSION_TEXT="gcc (GCC) 16.2.1 20260807 (Red Hat 16.2.1-1)"
 CONFIG_CC_IS_GCC=y
@@ -41,7 +41,7 @@ CONFIG_WERROR=y
 # CONFIG_UAPI_HEADER_TEST is not set
 CONFIG_LOCALVERSION=""
 # CONFIG_LOCALVERSION_AUTO is not set
-CONFIG_BUILD_SALT="7.3.5-0.el10ueknext.aarch64"
+CONFIG_BUILD_SALT="7.3.6-0.el10ueknext.aarch64"
 CONFIG_DEFAULT_INIT=""
 CONFIG_DEFAULT_HOSTNAME="(none)"
 CONFIG_SYSVIPC=y
@@ -7144,6 +7144,7 @@ CONFIG_DRM_AMD_ACP=y
 #
 CONFIG_DRM_AMD_DC=y
 CONFIG_DRM_AMD_DC_FP=y
+CONFIG_DRM_AMD_DC_DCE=y
 # CONFIG_DEBUG_KERNEL_DC is not set
 # CONFIG_DRM_AMD_SECURE_DISPLAY is not set
 # end of Display Engine Configuration
@@ -9807,8 +9808,8 @@ CONFIG_COMMON_CLK_QCOM=m
 # CONFIG_CLK_GLYMUR_CAMCC is not set
 # CONFIG_CLK_GLYMUR_DISPCC is not set
 # CONFIG_CLK_GLYMUR_EVACC is not set
-# CONFIG_CLK_GLYMUR_GCC is not set
-# CONFIG_CLK_GLYMUR_GPUCC is not set
+CONFIG_CLK_GLYMUR_GCC=m
+CONFIG_CLK_GLYMUR_GPUCC=m
 # CONFIG_CLK_GLYMUR_TCSRCC is not set
 # CONFIG_CLK_GLYMUR_VIDEOCC is not set
 # CONFIG_CLK_KAANAPALI_CAMCC is not set

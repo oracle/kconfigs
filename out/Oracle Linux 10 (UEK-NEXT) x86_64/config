@@ -1,6 +1,6 @@
 #
 # Automatically generated file; DO NOT EDIT.
-# Linux/x86 7.3.5-0.el10ueknext.x86_64 Kernel Configuration
+# Linux/x86 7.3.6-0.el10ueknext.x86_64 Kernel Configuration
 #
 CONFIG_CC_VERSION_TEXT="gcc (GCC) 16.2.1 20260807 (Red Hat 16.2.1-1)"
 CONFIG_CC_IS_GCC=y
@@ -41,7 +41,7 @@ CONFIG_WERROR=y
 # CONFIG_UAPI_HEADER_TEST is not set
 CONFIG_LOCALVERSION=""
 # CONFIG_LOCALVERSION_AUTO is not set
-CONFIG_BUILD_SALT="7.3.5-0.el10ueknext.x86_64"
+CONFIG_BUILD_SALT="7.3.6-0.el10ueknext.x86_64"
 CONFIG_HAVE_KERNEL_GZIP=y
 CONFIG_HAVE_KERNEL_BZIP2=y
 CONFIG_HAVE_KERNEL_LZMA=y
@@ -6692,6 +6692,7 @@ CONFIG_DRM_AMDGPU_USERPTR=y
 #
 CONFIG_DRM_AMD_DC=y
 CONFIG_DRM_AMD_DC_FP=y
+CONFIG_DRM_AMD_DC_DCE=y
 # CONFIG_DEBUG_KERNEL_DC is not set
 # CONFIG_DRM_AMD_SECURE_DISPLAY is not set
 # end of Display Engine Configuration
