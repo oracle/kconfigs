@@ -426,8 +426,8 @@
                 "source_index_state": {
                     "data": {
                         "db_url": "https://geo.mirror.pkgbuild.com/core/os/x86_64/core.db.tar.gz",
-                        "etag": "\"6b2cf092-20136\"",
-                        "last_modified": "Thu, 24 Dec 2026 10:14:42 GMT"
+                        "etag": "\"6b2dc728-20176\"",
+                        "last_modified": "Fri, 25 Dec 2026 01:30:16 GMT"
                     },
                     "kind": "kconfigs.pacman.PacmanIndex",
                     "uid": "https://geo.mirror.pkgbuild.com/core/os/x86_64/ repo=core"
@@ -843,7 +843,7 @@
                     "data": {
                         "checksum": [
                             "sha256",
-                            "c147bbaade00d4b2068726cbc0f3569d84c0b64bab08de11acbe8a17c34d6f6c"
+                            "e2b7b7d066bec51bd91e676c55becd313271309511d15d72db563e88fc49e45b"
                         ],
                         "packages_path": "main/binary-arm64/Packages.xz"
                     },
@@ -865,7 +865,7 @@
                     "data": {
                         "checksum": [
                             "sha256",
-                            "68414b86be336f5b7069cbc3cec638f58d14a04097e2ee4ab67cae69123d1ab3"
+                            "fa9358b26787be0ee6bae199aff72168337309b4a5545100c89df6472e52ec92"
                         ],
                         "packages_path": "main/binary-amd64/Packages.xz"
                     },
@@ -1041,9 +1041,9 @@
                     "data": {
                         "checksum": [
                             "sha256",
-                            "c103586d9bbcc0a0ddcf4e403bf81e5f341a40faf8b2d7291dbb2bb552ceda99"
+                            "0739ea39ccd93acee13ed6fbcf20b12d0d1237806d7716be3e6285440784ccf9"
                         ],
-                        "primary_url": "https://dl.fedoraproject.org/pub/fedora/linux/development/rawhide/Everything/aarch64/os/repodata/c103586d9bbcc0a0ddcf4e403bf81e5f341a40faf8b2d7291dbb2bb552ceda99-primary.sqlite.zst"
+                        "primary_url": "https://dl.fedoraproject.org/pub/fedora/linux/development/rawhide/Everything/aarch64/os/repodata/0739ea39ccd93acee13ed6fbcf20b12d0d1237806d7716be3e6285440784ccf9-primary.sqlite.zst"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://dl.fedoraproject.org/pub/fedora/linux/development/rawhide/Everything/aarch64/os/ key=RPM-GPG-KEY-fedora-46-primary"
@@ -1063,9 +1063,9 @@
                     "data": {
                         "checksum": [
                             "sha256",
-                            "e657f128d1067ddef0b69675e7398eea0cb362a7a192989bde15d8e6e982a266"
+                            "d8588f9a6f97fb2367ab9e041593f7861bf6b4fe89ffc0f5f3d99811bc08dfe6"
                         ],
-                        "primary_url": "https://dl.fedoraproject.org/pub/fedora/linux/development/rawhide/Everything/x86_64/os/repodata/e657f128d1067ddef0b69675e7398eea0cb362a7a192989bde15d8e6e982a266-primary.sqlite.zst"
+                        "primary_url": "https://dl.fedoraproject.org/pub/fedora/linux/development/rawhide/Everything/x86_64/os/repodata/d8588f9a6f97fb2367ab9e041593f7861bf6b4fe89ffc0f5f3d99811bc08dfe6-primary.sqlite.zst"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://dl.fedoraproject.org/pub/fedora/linux/development/rawhide/Everything/x86_64/os/ key=RPM-GPG-KEY-fedora-46-primary"
@@ -1100,66 +1100,66 @@
             "artifact": {
                 "checksum": [
                     "sha256",
-                    "f9f0a3a5435194c62dd43b47817ea375fc7313fc92bbf1ded0408879f4e24d43"
+                    "86ba5a099a0e0755ca5eed1fadf834522d4e6d83e587efbe564bc9222abca398"
                 ],
                 "signature_url": null,
                 "source_index_state": {
                     "data": {
                         "checksum": [
                             "sha256",
-                            "9dc7eb45a36498a387b0f68ba055956659e4797c692967324334fa6db1121678"
+                            "be1a25f5cb2d8ecac617403e608920bd58abcd6b52db839ae02b51680e2c7321"
                         ],
-                        "primary_url": "https://yum.oracle.com/repo/OracleLinux/OL10/UEKR8/aarch64/repodata/9dc7eb45a36498a387b0f68ba055956659e4797c692967324334fa6db1121678-primary.sqlite.bz2"
+                        "primary_url": "https://yum.oracle.com/repo/OracleLinux/OL10/UEKR8/aarch64/repodata/be1a25f5cb2d8ecac617403e608920bd58abcd6b52db839ae02b51680e2c7321-primary.sqlite.bz2"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://yum.oracle.com/repo/OracleLinux/OL10/UEKR8/aarch64/ key=RPM-GPG-KEY-oracle-ol10"
                 },
-                "url": "https://yum.oracle.com/repo/OracleLinux/OL10/UEKR8/aarch64/getPackage/kernel-uek64k-core-6.12.0-209.119.7.3.el10uek.aarch64.rpm",
-                "version": "6.12.0-209.119.7.3.el10uek"
+                "url": "https://yum.oracle.com/repo/OracleLinux/OL10/UEKR8/aarch64/getPackage/kernel-uek64k-core-6.12.0-209.119.7.4.el10uek.aarch64.rpm",
+                "version": "6.12.0-209.119.7.4.el10uek"
             }
         },
         "Oracle Linux 10 (UEK 8) aarch64": {
             "artifact": {
                 "checksum": [
                     "sha256",
-                    "3f8307bd7c0fe7b37ca58ac35c7d2635ad1c7d9ce2548296082655abf5cece7c"
+                    "940bc3dda6e111fe45e11aea8177a75bc740b16e47d7c45d6598ddec05b47ba1"
                 ],
                 "signature_url": null,
                 "source_index_state": {
                     "data": {
                         "checksum": [
                             "sha256",
-                            "9dc7eb45a36498a387b0f68ba055956659e4797c692967324334fa6db1121678"
+                            "be1a25f5cb2d8ecac617403e608920bd58abcd6b52db839ae02b51680e2c7321"
                         ],
-                        "primary_url": "https://yum.oracle.com/repo/OracleLinux/OL10/UEKR8/aarch64/repodata/9dc7eb45a36498a387b0f68ba055956659e4797c692967324334fa6db1121678-primary.sqlite.bz2"
+                        "primary_url": "https://yum.oracle.com/repo/OracleLinux/OL10/UEKR8/aarch64/repodata/be1a25f5cb2d8ecac617403e608920bd58abcd6b52db839ae02b51680e2c7321-primary.sqlite.bz2"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://yum.oracle.com/repo/OracleLinux/OL10/UEKR8/aarch64/ key=RPM-GPG-KEY-oracle-ol10"
                 },
-                "url": "https://yum.oracle.com/repo/OracleLinux/OL10/UEKR8/aarch64/getPackage/kernel-uek-core-6.12.0-209.119.7.3.el10uek.aarch64.rpm",
-                "version": "6.12.0-209.119.7.3.el10uek"
+                "url": "https://yum.oracle.com/repo/OracleLinux/OL10/UEKR8/aarch64/getPackage/kernel-uek-core-6.12.0-209.119.7.4.el10uek.aarch64.rpm",
+                "version": "6.12.0-209.119.7.4.el10uek"
             }
         },
         "Oracle Linux 10 (UEK 8) x86_64": {
             "artifact": {
                 "checksum": [
                     "sha256",
-                    "d5d66a363db94a139f693c439a7d8cbce1c0730519ce58d39243fb3d56c099fd"
+                    "57ad5853e7296300af18022e379cf475c616a5e60b468b34ed51316d35ffd5eb"
                 ],
                 "signature_url": null,
                 "source_index_state": {
                     "data": {
                         "checksum": [
                             "sha256",
-                            "6292e752479d5dbb454ead789a068c13d3beea5da84455867c9782725cfd3cf7"
+                            "b8ec6f5a6cbe09ea3869e089c6fd529b8f2d3ebad2dfa4ad80841cf64c72d0be"
                         ],
-                        "primary_url": "https://yum.oracle.com/repo/OracleLinux/OL10/UEKR8/x86_64/repodata/6292e752479d5dbb454ead789a068c13d3beea5da84455867c9782725cfd3cf7-primary.sqlite.bz2"
+                        "primary_url": "https://yum.oracle.com/repo/OracleLinux/OL10/UEKR8/x86_64/repodata/b8ec6f5a6cbe09ea3869e089c6fd529b8f2d3ebad2dfa4ad80841cf64c72d0be-primary.sqlite.bz2"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://yum.oracle.com/repo/OracleLinux/OL10/UEKR8/x86_64/ key=RPM-GPG-KEY-oracle-ol10"
                 },
-                "url": "https://yum.oracle.com/repo/OracleLinux/OL10/UEKR8/x86_64/getPackage/kernel-uek-core-6.12.0-209.119.7.3.el10uek.x86_64.rpm",
-                "version": "6.12.0-209.119.7.3.el10uek"
+                "url": "https://yum.oracle.com/repo/OracleLinux/OL10/UEKR8/x86_64/getPackage/kernel-uek-core-6.12.0-209.119.7.4.el10uek.x86_64.rpm",
+                "version": "6.12.0-209.119.7.4.el10uek"
             }
         },
         "Oracle Linux 10 (UEK-NEXT) aarch64": {
@@ -1364,88 +1364,88 @@
             "artifact": {
                 "checksum": [
                     "sha256",
-                    "c37977bd2451481f7d546c0d703b6100b4280066c0e08027f38625b646b44d7a"
+                    "c0d5fcd738aa0592dc69a5f3461a4cf827b540a8797de4d6859f4f1020edfe8f"
                 ],
                 "signature_url": null,
                 "source_index_state": {
                     "data": {
                         "checksum": [
                             "sha256",
-                            "2c5c7f3dbe785223c6ba4f11d970426e808d9a34bd0ae83895154b32f95b957e"
+                            "ee0584e52f0b9d28f713a28b103ceb8c78cc2476dfffc3720edc1f344a5a2cd4"
                         ],
-                        "primary_url": "https://yum.oracle.com/repo/OracleLinux/OL8/baseos/latest/aarch64/repodata/2c5c7f3dbe785223c6ba4f11d970426e808d9a34bd0ae83895154b32f95b957e-primary.sqlite.bz2"
+                        "primary_url": "https://yum.oracle.com/repo/OracleLinux/OL8/baseos/latest/aarch64/repodata/ee0584e52f0b9d28f713a28b103ceb8c78cc2476dfffc3720edc1f344a5a2cd4-primary.sqlite.bz2"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://yum.oracle.com/repo/OracleLinux/OL8/baseos/latest/aarch64/ key=RPM-GPG-KEY-oracle-ol8"
                 },
-                "url": "https://yum.oracle.com/repo/OracleLinux/OL8/baseos/latest/aarch64/getPackage/kernel-uek-5.4.17-2136.362.6.1.el8uek.aarch64.rpm",
-                "version": "5.4.17-2136.362.6.1.el8uek"
+                "url": "https://yum.oracle.com/repo/OracleLinux/OL8/baseos/latest/aarch64/getPackage/kernel-uek-5.4.17-2136.362.6.2.el8uek.aarch64.rpm",
+                "version": "5.4.17-2136.362.6.2.el8uek"
             }
         },
         "Oracle Linux 8 (UEK 6) x86_64": {
             "artifact": {
                 "checksum": [
                     "sha256",
-                    "e9ff8f55649cb76b7865b034c4141fffb77d9e3cb93336d46716988da355d0df"
+                    "694f07e22b9c3aa1eabdb145bfb14b612dd385fc72213016f40b18c905209429"
                 ],
                 "signature_url": null,
                 "source_index_state": {
                     "data": {
                         "checksum": [
                             "sha256",
-                            "37f2525530344b9f27de6ce4344c8a1ca034b4d4facbc9ad59293a12c0366461"
+                            "c1008a47f5a736a5788ca7ca9699992dee5a0eb071022adcdeaca0b376d13854"
                         ],
-                        "primary_url": "https://yum.oracle.com/repo/OracleLinux/OL8/UEKR6/x86_64/repodata/37f2525530344b9f27de6ce4344c8a1ca034b4d4facbc9ad59293a12c0366461-primary.sqlite.bz2"
+                        "primary_url": "https://yum.oracle.com/repo/OracleLinux/OL8/UEKR6/x86_64/repodata/c1008a47f5a736a5788ca7ca9699992dee5a0eb071022adcdeaca0b376d13854-primary.sqlite.bz2"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://yum.oracle.com/repo/OracleLinux/OL8/UEKR6/x86_64/ key=RPM-GPG-KEY-oracle-ol8"
                 },
-                "url": "https://yum.oracle.com/repo/OracleLinux/OL8/UEKR6/x86_64/getPackage/kernel-uek-5.4.17-2136.362.6.1.el8uek.x86_64.rpm",
-                "version": "5.4.17-2136.362.6.1.el8uek"
+                "url": "https://yum.oracle.com/repo/OracleLinux/OL8/UEKR6/x86_64/getPackage/kernel-uek-5.4.17-2136.362.6.2.el8uek.x86_64.rpm",
+                "version": "5.4.17-2136.362.6.2.el8uek"
             }
         },
         "Oracle Linux 8 (UEK 7) aarch64": {
             "artifact": {
                 "checksum": [
                     "sha256",
-                    "4632ea7040c844ecb5bd6ef0f0dd352a79a6ef8723d4b04815fa09eff0ef429e"
+                    "bae64f3926b246ae015f51e8e8b13bca3b4adbfe7303aa66140ef482317e3f2c"
                 ],
                 "signature_url": null,
                 "source_index_state": {
                     "data": {
                         "checksum": [
                             "sha256",
-                            "a99f073ea6a50b0d510e2d833b44066f4e5ee17ccb5583b68a6a6d99b3e6a6e7"
+                            "4b70660f37d7d1f7d2a38b3799b28d034f5bee34e53924b44eff550f11350a6a"
                         ],
-                        "primary_url": "https://yum.oracle.com/repo/OracleLinux/OL8/UEKR7/aarch64/repodata/a99f073ea6a50b0d510e2d833b44066f4e5ee17ccb5583b68a6a6d99b3e6a6e7-primary.sqlite.bz2"
+                        "primary_url": "https://yum.oracle.com/repo/OracleLinux/OL8/UEKR7/aarch64/repodata/4b70660f37d7d1f7d2a38b3799b28d034f5bee34e53924b44eff550f11350a6a-primary.sqlite.bz2"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://yum.oracle.com/repo/OracleLinux/OL8/UEKR7/aarch64/ key=RPM-GPG-KEY-oracle-ol8"
                 },
-                "url": "https://yum.oracle.com/repo/OracleLinux/OL8/UEKR7/aarch64/getPackage/kernel-uek-core-5.15.0-327.226.5.5.el8uek.aarch64.rpm",
-                "version": "5.15.0-327.226.5.5.el8uek"
+                "url": "https://yum.oracle.com/repo/OracleLinux/OL8/UEKR7/aarch64/getPackage/kernel-uek-core-5.15.0-327.226.5.6.el8uek.aarch64.rpm",
+                "version": "5.15.0-327.226.5.6.el8uek"
             }
         },
         "Oracle Linux 8 (UEK 7) x86_64": {
             "artifact": {
                 "checksum": [
                     "sha256",
-                    "ca701d7ad9171788a709b8a398847ff44247619c0dc66c054a05f176c03e855d"
+                    "37ba8d3fca0d79c1c99772f97a5c20d65015f0e3dc19ce12b4a84e379b900dd4"
                 ],
                 "signature_url": null,
                 "source_index_state": {
                     "data": {
                         "checksum": [
                             "sha256",
-                            "ae4fd1b679422bf81e271c3cf0160ae1d417e583b38b2990440ceb13692759c2"
+                            "05a603167f4eb2cd8726795c32e3ab989b493de9e96ac0e10cb28a67672791b9"
                         ],
-                        "primary_url": "https://yum.oracle.com/repo/OracleLinux/OL8/UEKR7/x86_64/repodata/ae4fd1b679422bf81e271c3cf0160ae1d417e583b38b2990440ceb13692759c2-primary.sqlite.bz2"
+                        "primary_url": "https://yum.oracle.com/repo/OracleLinux/OL8/UEKR7/x86_64/repodata/05a603167f4eb2cd8726795c32e3ab989b493de9e96ac0e10cb28a67672791b9-primary.sqlite.bz2"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://yum.oracle.com/repo/OracleLinux/OL8/UEKR7/x86_64/ key=RPM-GPG-KEY-oracle-ol8"
                 },
-                "url": "https://yum.oracle.com/repo/OracleLinux/OL8/UEKR7/x86_64/getPackage/kernel-uek-core-5.15.0-327.226.5.5.el8uek.x86_64.rpm",
-                "version": "5.15.0-327.226.5.5.el8uek"
+                "url": "https://yum.oracle.com/repo/OracleLinux/OL8/UEKR7/x86_64/getPackage/kernel-uek-core-5.15.0-327.226.5.6.el8uek.x86_64.rpm",
+                "version": "5.15.0-327.226.5.6.el8uek"
             }
         },
         "Oracle Linux 9 (Red Hat Compatible) x86_64": {
@@ -1474,110 +1474,110 @@
             "artifact": {
                 "checksum": [
                     "sha256",
-                    "74dc7f8c4d99d4034731fe248254ab16ce8d0ec570aaa38ebf4967b36289c32e"
+                    "a95e851e1ca5cc63829027dfae29f3e417cfa700a861b91cb0fc1cd89dfa3a3c"
                 ],
                 "signature_url": null,
                 "source_index_state": {
                     "data": {
                         "checksum": [
                             "sha256",
-                            "85f5c4a0cd75d7d8ec13eeaed06a0d1572addf66f0c636a866220c66668094cc"
+                            "612360f2b327ec79b5d594099da4a7626d46ab7fa3f1b7a786e915eaece740a1"
                         ],
-                        "primary_url": "https://yum.oracle.com/repo/OracleLinux/OL9/baseos/latest/aarch64/repodata/85f5c4a0cd75d7d8ec13eeaed06a0d1572addf66f0c636a866220c66668094cc-primary.sqlite.bz2"
+                        "primary_url": "https://yum.oracle.com/repo/OracleLinux/OL9/baseos/latest/aarch64/repodata/612360f2b327ec79b5d594099da4a7626d46ab7fa3f1b7a786e915eaece740a1-primary.sqlite.bz2"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://yum.oracle.com/repo/OracleLinux/OL9/baseos/latest/aarch64/ key=RPM-GPG-KEY-oracle-ol9"
                 },
-                "url": "https://yum.oracle.com/repo/OracleLinux/OL9/baseos/latest/aarch64/getPackage/kernel-uek-core-5.15.0-327.226.5.5.el9uek.aarch64.rpm",
-                "version": "5.15.0-327.226.5.5.el9uek"
+                "url": "https://yum.oracle.com/repo/OracleLinux/OL9/baseos/latest/aarch64/getPackage/kernel-uek-core-5.15.0-327.226.5.6.el9uek.aarch64.rpm",
+                "version": "5.15.0-327.226.5.6.el9uek"
             }
         },
         "Oracle Linux 9 (UEK 7) x86_64": {
             "artifact": {
                 "checksum": [
                     "sha256",
-                    "db7132f97381d5fd49d55dc814eca26bc9c3392e8db404d4bcb923e3c7f89197"
+                    "53fb881da36cdcf086fe6a331a8fc37f2f37de613d5d47e01da090b01d8089d8"
                 ],
                 "signature_url": null,
                 "source_index_state": {
                     "data": {
                         "checksum": [
                             "sha256",
-                            "426939af47fd1a2b17e5eca9c3988a0ede274ee21ab9c7ef30e1dc7dca27de35"
+                            "38d5e31fc482499bc0c090cc1eaea9ddef601e87f0b5d4d6bf15b9f2c667007d"
                         ],
-                        "primary_url": "https://yum.oracle.com/repo/OracleLinux/OL9/UEKR7/x86_64/repodata/426939af47fd1a2b17e5eca9c3988a0ede274ee21ab9c7ef30e1dc7dca27de35-primary.sqlite.bz2"
+                        "primary_url": "https://yum.oracle.com/repo/OracleLinux/OL9/UEKR7/x86_64/repodata/38d5e31fc482499bc0c090cc1eaea9ddef601e87f0b5d4d6bf15b9f2c667007d-primary.sqlite.bz2"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://yum.oracle.com/repo/OracleLinux/OL9/UEKR7/x86_64/ key=RPM-GPG-KEY-oracle-ol9"
                 },
-                "url": "https://yum.oracle.com/repo/OracleLinux/OL9/UEKR7/x86_64/getPackage/kernel-uek-core-5.15.0-327.226.5.5.el9uek.x86_64.rpm",
-                "version": "5.15.0-327.226.5.5.el9uek"
+                "url": "https://yum.oracle.com/repo/OracleLinux/OL9/UEKR7/x86_64/getPackage/kernel-uek-core-5.15.0-327.226.5.6.el9uek.x86_64.rpm",
+                "version": "5.15.0-327.226.5.6.el9uek"
             }
         },
         "Oracle Linux 9 (UEK 8 - 64k Page) aarch64": {
             "artifact": {
                 "checksum": [
                     "sha256",
-                    "90f4a6623f51710203439dea31f41922e815bbbee90d2bfdbc8886d600e219aa"
+                    "efb6599dbda09adc53dc67960174397267f99f4246c5360c8091a84f0fc85c48"
                 ],
                 "signature_url": null,
                 "source_index_state": {
                     "data": {
                         "checksum": [
                             "sha256",
-                            "dba486dbfc85795941648113318075fd4912c05d7d955865438dadc461b8573f"
+                            "8d7e0fec9517939a4ae7bfd8f82dc8b8d692420b1b1665e3fac099dc64dcdba8"
                         ],
-                        "primary_url": "https://yum.oracle.com/repo/OracleLinux/OL9/UEKR8/aarch64/repodata/dba486dbfc85795941648113318075fd4912c05d7d955865438dadc461b8573f-primary.sqlite.bz2"
+                        "primary_url": "https://yum.oracle.com/repo/OracleLinux/OL9/UEKR8/aarch64/repodata/8d7e0fec9517939a4ae7bfd8f82dc8b8d692420b1b1665e3fac099dc64dcdba8-primary.sqlite.bz2"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://yum.oracle.com/repo/OracleLinux/OL9/UEKR8/aarch64/ key=RPM-GPG-KEY-oracle-ol9"
                 },
-                "url": "https://yum.oracle.com/repo/OracleLinux/OL9/UEKR8/aarch64/getPackage/kernel-uek64k-core-6.12.0-209.119.7.3.el9uek.aarch64.rpm",
-                "version": "6.12.0-209.119.7.3.el9uek"
+                "url": "https://yum.oracle.com/repo/OracleLinux/OL9/UEKR8/aarch64/getPackage/kernel-uek64k-core-6.12.0-209.119.7.4.el9uek.aarch64.rpm",
+                "version": "6.12.0-209.119.7.4.el9uek"
             }
         },
         "Oracle Linux 9 (UEK 8) aarch64": {
             "artifact": {
                 "checksum": [
                     "sha256",
-                    "36d0f1769bdf843bf867d0d966dd71fc1965cb123b06ef820071a05da779a464"
+                    "5744feee85e3a568bc13eb319091e4fd462cd21bb8b27ecf222abea8cc9b2c34"
                 ],
                 "signature_url": null,
                 "source_index_state": {
                     "data": {
                         "checksum": [
                             "sha256",
-                            "dba486dbfc85795941648113318075fd4912c05d7d955865438dadc461b8573f"
+                            "8d7e0fec9517939a4ae7bfd8f82dc8b8d692420b1b1665e3fac099dc64dcdba8"
                         ],
-                        "primary_url": "https://yum.oracle.com/repo/OracleLinux/OL9/UEKR8/aarch64/repodata/dba486dbfc85795941648113318075fd4912c05d7d955865438dadc461b8573f-primary.sqlite.bz2"
+                        "primary_url": "https://yum.oracle.com/repo/OracleLinux/OL9/UEKR8/aarch64/repodata/8d7e0fec9517939a4ae7bfd8f82dc8b8d692420b1b1665e3fac099dc64dcdba8-primary.sqlite.bz2"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://yum.oracle.com/repo/OracleLinux/OL9/UEKR8/aarch64/ key=RPM-GPG-KEY-oracle-ol9"
                 },
-                "url": "https://yum.oracle.com/repo/OracleLinux/OL9/UEKR8/aarch64/getPackage/kernel-uek-core-6.12.0-209.119.7.3.el9uek.aarch64.rpm",
-                "version": "6.12.0-209.119.7.3.el9uek"
+                "url": "https://yum.oracle.com/repo/OracleLinux/OL9/UEKR8/aarch64/getPackage/kernel-uek-core-6.12.0-209.119.7.4.el9uek.aarch64.rpm",
+                "version": "6.12.0-209.119.7.4.el9uek"
             }
         },
         "Oracle Linux 9 (UEK 8) x86_64": {
             "artifact": {
                 "checksum": [
                     "sha256",
-                    "e937bbe16cbda8a328a8880028b3e715a53511e6d3943cfe60c61820e90d28c7"
+                    "2c848bd7ae3ef5cfc6b51a6a2b269fbe58ae2e062752f2f59891803a45af7cfe"
                 ],
                 "signature_url": null,
                 "source_index_state": {
                     "data": {
                         "checksum": [
                             "sha256",
-                            "c03a1d7857bdc0395a8b2905a7b10820bcd01726cd7d37b00bf6c9cb689fed37"
+                            "9f33d5c88a0b46e12323157e6ed96352ddfd720189c6f6d74ef1c29675275186"
                         ],
-                        "primary_url": "https://yum.oracle.com/repo/OracleLinux/OL9/UEKR8/x86_64/repodata/c03a1d7857bdc0395a8b2905a7b10820bcd01726cd7d37b00bf6c9cb689fed37-primary.sqlite.bz2"
+                        "primary_url": "https://yum.oracle.com/repo/OracleLinux/OL9/UEKR8/x86_64/repodata/9f33d5c88a0b46e12323157e6ed96352ddfd720189c6f6d74ef1c29675275186-primary.sqlite.bz2"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://yum.oracle.com/repo/OracleLinux/OL9/UEKR8/x86_64/ key=RPM-GPG-KEY-oracle-ol9"
                 },
-                "url": "https://yum.oracle.com/repo/OracleLinux/OL9/UEKR8/x86_64/getPackage/kernel-uek-core-6.12.0-209.119.7.3.el9uek.x86_64.rpm",
-                "version": "6.12.0-209.119.7.3.el9uek"
+                "url": "https://yum.oracle.com/repo/OracleLinux/OL9/UEKR8/x86_64/getPackage/kernel-uek-core-6.12.0-209.119.7.4.el9uek.x86_64.rpm",
+                "version": "6.12.0-209.119.7.4.el9uek"
             }
         },
         "Oracle Linux 9 (UEK-NEXT) aarch64": {
@@ -2832,22 +2832,22 @@
             "artifact": {
                 "checksum": [
                     "sha512",
-                    "6957b1b99b16e1ac64bd78fb5c186276ad0e63f4750e40925e86d4c6a21d26a798e304a8c4045f26144e80c6b79fa0bc506e2a91571ad87557a59140a918954f"
+                    "bb30db288acf768df43650c92b997cfaed0f8ea2bbd511e7d9c8fec04b0278a04c5d1043d4f9d1dc5c8c0c0ecae6d4c6c8db5aab068b88956560c811ac6f6e3c"
                 ],
                 "signature_url": null,
                 "source_index_state": {
                     "data": {
                         "checksum": [
                             "sha512",
-                            "27509e01bd2b695ec65f1dd60783eaee3b36982ecc6928e4a6b44ceabe6c3037fd2eff9be1d46b7a73d06740f0a1894edf187eb6cde9bc3e9ceced0cb634bc34"
+                            "cb0d1a529ee93f1d9af4524b9e30af8be5f7e83390a68540fdb889ad4d07a41f232de7895ffe09654b07b69ef9639184c4d8418245807e04a66c92510acb934a"
                         ],
-                        "primary_url": "https://download.opensuse.org/ports/aarch64/tumbleweed/repo/oss/aarch64/repodata/27509e01bd2b695ec65f1dd60783eaee3b36982ecc6928e4a6b44ceabe6c3037fd2eff9be1d46b7a73d06740f0a1894edf187eb6cde9bc3e9ceced0cb634bc34-primary.xml.zst"
+                        "primary_url": "https://download.opensuse.org/ports/aarch64/tumbleweed/repo/oss/aarch64/repodata/cb0d1a529ee93f1d9af4524b9e30af8be5f7e83390a68540fdb889ad4d07a41f232de7895ffe09654b07b69ef9639184c4d8418245807e04a66c92510acb934a-primary.xml.zst"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://download.opensuse.org/ports/aarch64/tumbleweed/repo/oss/aarch64/ key=RPM-GPG-KEY-opensuse-tw"
                 },
-                "url": "https://download.opensuse.org/ports/aarch64/tumbleweed/repo/oss/aarch64/../aarch64/kernel-default-7.3.9-1.1.aarch64.rpm",
-                "version": "7.3.9-1.1"
+                "url": "https://download.opensuse.org/ports/aarch64/tumbleweed/repo/oss/aarch64/../aarch64/kernel-default-7.3.10-1.1.aarch64.rpm",
+                "version": "7.3.10-1.1"
             }
         },
         "openSUSE Tumbleweed ppc64le": {
