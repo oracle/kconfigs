@@ -366,16 +366,16 @@
                 "source_index_state": {
                     "data": {
                         "month": 10,
-                        "revision": 7,
-                        "url": "https://dl.google.com/android/gki/gki-certified-boot-android15-6.6-2026-10_r7.zip",
-                        "version": "2026-10_r7",
+                        "revision": 8,
+                        "url": "https://dl.google.com/android/gki/gki-certified-boot-android15-6.6-2026-10_r8.zip",
+                        "version": "2026-10_r8",
                         "year": 2026
                     },
                     "kind": "kconfigs.android.AndroidGkiIndex",
                     "uid": "https://source.android.com/docs/core/architecture/kernel/gki-android15-6_6-release-builds"
                 },
-                "url": "https://dl.google.com/android/gki/gki-certified-boot-android15-6.6-2026-10_r7.zip",
-                "version": "2026-10_r7"
+                "url": "https://dl.google.com/android/gki/gki-certified-boot-android15-6.6-2026-10_r8.zip",
+                "version": "2026-10_r8"
             }
         },
         "Android 16 (6.12) aarch64": {
@@ -420,20 +420,20 @@
             "artifact": {
                 "checksum": [
                     "sha256",
-                    "f0d6617ecb648e7ed680cf1d3d0e3e16d840e5dcb5020ea60564013f20294e70"
+                    "a26197d0d41e819ac89554e80f9383137c5e7e8441145ac5bd81e28d14beec82"
                 ],
-                "signature_url": "https://geo.mirror.pkgbuild.com/core/os/x86_64/linux-7.3.10.arch1-1-x86_64.pkg.tar.zst.sig",
+                "signature_url": "https://geo.mirror.pkgbuild.com/core/os/x86_64/linux-7.3.11.arch1-2-x86_64.pkg.tar.zst.sig",
                 "source_index_state": {
                     "data": {
                         "db_url": "https://geo.mirror.pkgbuild.com/core/os/x86_64/core.db.tar.gz",
-                        "etag": "\"6b2dc728-20176\"",
-                        "last_modified": "Fri, 25 Dec 2026 01:30:16 GMT"
+                        "etag": "\"6b325fc8-20231\"",
+                        "last_modified": "Mon, 28 Dec 2026 13:10:32 GMT"
                     },
                     "kind": "kconfigs.pacman.PacmanIndex",
                     "uid": "https://geo.mirror.pkgbuild.com/core/os/x86_64/ repo=core"
                 },
-                "url": "https://geo.mirror.pkgbuild.com/core/os/x86_64/linux-7.3.10.arch1-1-x86_64.pkg.tar.zst",
-                "version": "7.3.10.arch1-1"
+                "url": "https://geo.mirror.pkgbuild.com/core/os/x86_64/linux-7.3.11.arch1-2-x86_64.pkg.tar.zst",
+                "version": "7.3.11.arch1-2"
             }
         },
         "CentOS 10 Stream aarch64": {
@@ -843,7 +843,7 @@
                     "data": {
                         "checksum": [
                             "sha256",
-                            "e2b7b7d066bec51bd91e676c55becd313271309511d15d72db563e88fc49e45b"
+                            "e5094d8158d45273dae253f485639d529885856c8eb08639b4e24ff73688658f"
                         ],
                         "packages_path": "main/binary-arm64/Packages.xz"
                     },
@@ -865,7 +865,7 @@
                     "data": {
                         "checksum": [
                             "sha256",
-                            "fa9358b26787be0ee6bae199aff72168337309b4a5545100c89df6472e52ec92"
+                            "fa8a1d52de9829867c46d78c2ac5dfe0ac1d164fd03d89d151d7281d5dee2431"
                         ],
                         "packages_path": "main/binary-amd64/Packages.xz"
                     },
@@ -1034,44 +1034,44 @@
             "artifact": {
                 "checksum": [
                     "sha256",
-                    "52eb8d48910be8ce6bab2ea9c184c1df274d103a9fd9cead0b19b4d97015174f"
+                    "dee3db580380d253139f094528c6b0acb23a8244121efacd865336c55abd9cb4"
                 ],
                 "signature_url": null,
                 "source_index_state": {
                     "data": {
                         "checksum": [
                             "sha256",
-                            "0739ea39ccd93acee13ed6fbcf20b12d0d1237806d7716be3e6285440784ccf9"
+                            "34eb1ca9bee3be49604082c2e254ba9f1cb417a38f3aaf04755e333fbbbbb5ef"
                         ],
-                        "primary_url": "https://dl.fedoraproject.org/pub/fedora/linux/development/rawhide/Everything/aarch64/os/repodata/0739ea39ccd93acee13ed6fbcf20b12d0d1237806d7716be3e6285440784ccf9-primary.sqlite.zst"
+                        "primary_url": "https://dl.fedoraproject.org/pub/fedora/linux/development/rawhide/Everything/aarch64/os/repodata/34eb1ca9bee3be49604082c2e254ba9f1cb417a38f3aaf04755e333fbbbbb5ef-primary.sqlite.zst"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://dl.fedoraproject.org/pub/fedora/linux/development/rawhide/Everything/aarch64/os/ key=RPM-GPG-KEY-fedora-46-primary"
                 },
-                "url": "https://dl.fedoraproject.org/pub/fedora/linux/development/rawhide/Everything/aarch64/os/Packages/k/kernel-core-7.5.0-0.rc0.261223g204d9a62039b.1.fc46.aarch64.rpm",
-                "version": "7.5.0-0.rc0.261223g204d9a62039b.1.fc46"
+                "url": "https://dl.fedoraproject.org/pub/fedora/linux/development/rawhide/Everything/aarch64/os/Packages/k/kernel-core-7.5.0-0.rc0.261224ga79543c10b20.3.fc46.aarch64.rpm",
+                "version": "7.5.0-0.rc0.261224ga79543c10b20.3.fc46"
             }
         },
         "Fedora Rawhide x86_64": {
             "artifact": {
                 "checksum": [
                     "sha256",
-                    "9a7d5ee6b065812666823d1fa407fdab70afadf1a01cca9ed4f016dc2c2050a9"
+                    "7708b7e47c4cf864eaace87f345b6b1a795aecc81c3ed0ea22e87ab5662ccccb"
                 ],
                 "signature_url": null,
                 "source_index_state": {
                     "data": {
                         "checksum": [
                             "sha256",
-                            "d8588f9a6f97fb2367ab9e041593f7861bf6b4fe89ffc0f5f3d99811bc08dfe6"
+                            "39e4f9c8f4242dbd9e523b755ac2b1a19c510e5657acdd6e30ff7a9070afaab1"
                         ],
-                        "primary_url": "https://dl.fedoraproject.org/pub/fedora/linux/development/rawhide/Everything/x86_64/os/repodata/d8588f9a6f97fb2367ab9e041593f7861bf6b4fe89ffc0f5f3d99811bc08dfe6-primary.sqlite.zst"
+                        "primary_url": "https://dl.fedoraproject.org/pub/fedora/linux/development/rawhide/Everything/x86_64/os/repodata/39e4f9c8f4242dbd9e523b755ac2b1a19c510e5657acdd6e30ff7a9070afaab1-primary.sqlite.zst"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://dl.fedoraproject.org/pub/fedora/linux/development/rawhide/Everything/x86_64/os/ key=RPM-GPG-KEY-fedora-46-primary"
                 },
-                "url": "https://dl.fedoraproject.org/pub/fedora/linux/development/rawhide/Everything/x86_64/os/Packages/k/kernel-core-7.5.0-0.rc0.261223g204d9a62039b.1.fc46.x86_64.rpm",
-                "version": "7.5.0-0.rc0.261223g204d9a62039b.1.fc46"
+                "url": "https://dl.fedoraproject.org/pub/fedora/linux/development/rawhide/Everything/x86_64/os/Packages/k/kernel-core-7.5.0-0.rc0.261224ga79543c10b20.3.fc46.x86_64.rpm",
+                "version": "7.5.0-0.rc0.261224ga79543c10b20.3.fc46"
             }
         },
         "Oracle Linux 10 (Red Hat Compatible) x86_64": {
@@ -2751,9 +2751,9 @@
                     "data": {
                         "checksum": [
                             "sha512",
-                            "385f82d30f896c140d262074020a2190f347de7acc4c9b2214f76aeb60c8cebea10161b22c871a7a40f831e15c6e26c55870d337888827ff26ca1f5d9a8cfdad"
+                            "2583f8be472ea2f2f9bdc1bc868d89702e8c7a53f32bc5b3309b893376ee200b7a6a2cc825bad25b21b65a19cc23546586329fa69dc96979fcead433033821c3"
                         ],
-                        "primary_url": "https://download.opensuse.org/distribution/leap/16.0/repo/oss/aarch64/repodata/385f82d30f896c140d262074020a2190f347de7acc4c9b2214f76aeb60c8cebea10161b22c871a7a40f831e15c6e26c55870d337888827ff26ca1f5d9a8cfdad-primary.xml.zst"
+                        "primary_url": "https://download.opensuse.org/distribution/leap/16.0/repo/oss/aarch64/repodata/2583f8be472ea2f2f9bdc1bc868d89702e8c7a53f32bc5b3309b893376ee200b7a6a2cc825bad25b21b65a19cc23546586329fa69dc96979fcead433033821c3-primary.xml.zst"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://download.opensuse.org/distribution/leap/16.0/repo/oss/aarch64/ key=RPM-GPG-KEY-opensuse-16"
@@ -2773,9 +2773,9 @@
                     "data": {
                         "checksum": [
                             "sha512",
-                            "2039c727dc3adfc8b22ba824db66d52b1c84188702f70b10cf840c6e228458a4250af1e6324d28da06799d8e681e6c5e27e58da6403dcb42878f891cf5438c41"
+                            "2e9421f6269020fb2299e6312386400e4c92c98b7df250a899eb6d413ae7079b7eaaf73b4b315f9f0a8e2309e55e73999c9d2d2e91b5e93acb8c9ab58ad3f021"
                         ],
-                        "primary_url": "https://download.opensuse.org/distribution/leap/16.0/repo/oss/ppc64le/repodata/2039c727dc3adfc8b22ba824db66d52b1c84188702f70b10cf840c6e228458a4250af1e6324d28da06799d8e681e6c5e27e58da6403dcb42878f891cf5438c41-primary.xml.zst"
+                        "primary_url": "https://download.opensuse.org/distribution/leap/16.0/repo/oss/ppc64le/repodata/2e9421f6269020fb2299e6312386400e4c92c98b7df250a899eb6d413ae7079b7eaaf73b4b315f9f0a8e2309e55e73999c9d2d2e91b5e93acb8c9ab58ad3f021-primary.xml.zst"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://download.opensuse.org/distribution/leap/16.0/repo/oss/ppc64le/ key=RPM-GPG-KEY-opensuse-16"
@@ -2795,9 +2795,9 @@
                     "data": {
                         "checksum": [
                             "sha512",
-                            "47c5bb098884328b542ebcfeb2b57fbb9f67c8a61b2a889cc0f8cbe47476177f379199f750c522321c508f873703546364a59d4edd7c4c51c2bc60d130f93bce"
+                            "bee1e3b85ac6dcd4b0fe566b6f3259084a1359fcdd8686a9871e6c49ebfe41543ef4a1c4eace45c9707fe81126eb0011f2f80bcbb822f3977128a1173195f16b"
                         ],
-                        "primary_url": "https://download.opensuse.org/distribution/leap/16.0/repo/oss/s390x/repodata/47c5bb098884328b542ebcfeb2b57fbb9f67c8a61b2a889cc0f8cbe47476177f379199f750c522321c508f873703546364a59d4edd7c4c51c2bc60d130f93bce-primary.xml.zst"
+                        "primary_url": "https://download.opensuse.org/distribution/leap/16.0/repo/oss/s390x/repodata/bee1e3b85ac6dcd4b0fe566b6f3259084a1359fcdd8686a9871e6c49ebfe41543ef4a1c4eace45c9707fe81126eb0011f2f80bcbb822f3977128a1173195f16b-primary.xml.zst"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://download.opensuse.org/distribution/leap/16.0/repo/oss/s390x/ key=RPM-GPG-KEY-opensuse-16"
@@ -2817,9 +2817,9 @@
                     "data": {
                         "checksum": [
                             "sha512",
-                            "7cdc8115a7ffcabce261094d1021c4855a03c3b16dc569a0fb311f664c0c2eb10adac792a63474ddecc4adc29405d6d578c6e254c8b661206b40a2eb0fe85212"
+                            "0bba60a706672d0e22ef62bcafe62e0cafbc517d6536b9673e2c384555f05e063a6dd0c3b5908202777c03917f6b04acbeabfac5bd3f73241e6ff851f928ec99"
                         ],
-                        "primary_url": "https://download.opensuse.org/distribution/leap/16.0/repo/oss/x86_64/repodata/7cdc8115a7ffcabce261094d1021c4855a03c3b16dc569a0fb311f664c0c2eb10adac792a63474ddecc4adc29405d6d578c6e254c8b661206b40a2eb0fe85212-primary.xml.zst"
+                        "primary_url": "https://download.opensuse.org/distribution/leap/16.0/repo/oss/x86_64/repodata/0bba60a706672d0e22ef62bcafe62e0cafbc517d6536b9673e2c384555f05e063a6dd0c3b5908202777c03917f6b04acbeabfac5bd3f73241e6ff851f928ec99-primary.xml.zst"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://download.opensuse.org/distribution/leap/16.0/repo/oss/x86_64/ key=RPM-GPG-KEY-opensuse-16"
@@ -2927,9 +2927,9 @@
                     "data": {
                         "checksum": [
                             "sha512",
-                            "531424b08c338123446a5ca8233bb923fe9a00538defaea904dec831758e9b1bf24662a159f3ec9dadd1dd949a838b16a49fe28b1dbb15aa6db38d2f72a7c940"
+                            "7ee2f7c6c5e16747b4d8ecb50e67c955c8490168ca240f86053e6fd68a9813389b7a009aa304ac85c9b2cef8102a07f8ef2ec34979f0d9d920bdfacd38f395c5"
                         ],
-                        "primary_url": "https://download.opensuse.org/tumbleweed/repo/oss/repodata/531424b08c338123446a5ca8233bb923fe9a00538defaea904dec831758e9b1bf24662a159f3ec9dadd1dd949a838b16a49fe28b1dbb15aa6db38d2f72a7c940-primary.xml.zst"
+                        "primary_url": "https://download.opensuse.org/tumbleweed/repo/oss/repodata/7ee2f7c6c5e16747b4d8ecb50e67c955c8490168ca240f86053e6fd68a9813389b7a009aa304ac85c9b2cef8102a07f8ef2ec34979f0d9d920bdfacd38f395c5-primary.xml.zst"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://download.opensuse.org/tumbleweed/repo/oss/ key=RPM-GPG-KEY-opensuse-tw"
