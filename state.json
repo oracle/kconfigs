@@ -385,16 +385,16 @@
                 "source_index_state": {
                     "data": {
                         "month": 12,
-                        "revision": 9,
-                        "url": "https://dl.google.com/android/gki/gki-certified-boot-android16-6.12-2026-12_r9.zip",
-                        "version": "2026-12_r9",
+                        "revision": 10,
+                        "url": "https://dl.google.com/android/gki/gki-certified-boot-android16-6.12-2026-12_r10.zip",
+                        "version": "2026-12_r10",
                         "year": 2026
                     },
                     "kind": "kconfigs.android.AndroidGkiIndex",
                     "uid": "https://source.android.com/docs/core/architecture/kernel/gki-android16-6_12-release-builds"
                 },
-                "url": "https://dl.google.com/android/gki/gki-certified-boot-android16-6.12-2026-12_r9.zip",
-                "version": "2026-12_r9"
+                "url": "https://dl.google.com/android/gki/gki-certified-boot-android16-6.12-2026-12_r10.zip",
+                "version": "2026-12_r10"
             }
         },
         "Android 17 (6.18) aarch64": {
@@ -836,44 +836,44 @@
             "artifact": {
                 "checksum": [
                     "sha256",
-                    "6bc39d5aed63d3ab2fe397e0b00fefec697575d971f4ce56e0d8ea8ec75b8739"
+                    "7347e7c6ac73bd5e0d818fde9a9e1e0fe785084cf2281fdde94a1eaab8b6710f"
                 ],
                 "signature_url": null,
                 "source_index_state": {
                     "data": {
                         "checksum": [
                             "sha256",
-                            "e5094d8158d45273dae253f485639d529885856c8eb08639b4e24ff73688658f"
+                            "55cf2b890bf0502b05012e925569b0f54a58dce38ae02d059b80a8159d7a1a1c"
                         ],
                         "packages_path": "main/binary-arm64/Packages.xz"
                     },
                     "kind": "kconfigs.deb.DebIndex",
                     "uid": "http://ftp.us.debian.org/debian/ dists/forky/main/binary-arm64 key=debian"
                 },
-                "url": "http://ftp.us.debian.org/debian/pool/main/l/linux/linux-base-7.3.9+deb14-arm64_7.3.9-1_arm64.deb",
-                "version": "7.3.9-1"
+                "url": "http://ftp.us.debian.org/debian/pool/main/l/linux/linux-base-7.3.11+deb14-arm64_7.3.11-1_arm64.deb",
+                "version": "7.3.11-1"
             }
         },
         "Debian 14 Forky x86_64": {
             "artifact": {
                 "checksum": [
                     "sha256",
-                    "e13c86aa859691f7e00c5533df6332d81ce1b491256fc57ea118c85eae45b167"
+                    "b8c7d8f49562f4bc7a727af06c46979e3297b89cf0bd368a5dfd78d02ccceb0c"
                 ],
                 "signature_url": null,
                 "source_index_state": {
                     "data": {
                         "checksum": [
                             "sha256",
-                            "fa8a1d52de9829867c46d78c2ac5dfe0ac1d164fd03d89d151d7281d5dee2431"
+                            "1e9e1b4d8e424d99a0f5b148bd3847b8265358b246e0fdd8430e5050bc51dc3a"
                         ],
                         "packages_path": "main/binary-amd64/Packages.xz"
                     },
                     "kind": "kconfigs.deb.DebIndex",
                     "uid": "http://ftp.us.debian.org/debian/ dists/forky/main/binary-amd64 key=debian"
                 },
-                "url": "http://ftp.us.debian.org/debian/pool/main/l/linux/linux-base-7.3.9+deb14-amd64_7.3.9-1_amd64.deb",
-                "version": "7.3.9-1"
+                "url": "http://ftp.us.debian.org/debian/pool/main/l/linux/linux-base-7.3.11+deb14-amd64_7.3.11-1_amd64.deb",
+                "version": "7.3.11-1"
             }
         },
         "Fedora 43 aarch64": {
@@ -1041,9 +1041,9 @@
                     "data": {
                         "checksum": [
                             "sha256",
-                            "34eb1ca9bee3be49604082c2e254ba9f1cb417a38f3aaf04755e333fbbbbb5ef"
+                            "819dc1b722d47222a7eb8f6bc076041753dc511825698a706ea93e87f05f306f"
                         ],
-                        "primary_url": "https://dl.fedoraproject.org/pub/fedora/linux/development/rawhide/Everything/aarch64/os/repodata/34eb1ca9bee3be49604082c2e254ba9f1cb417a38f3aaf04755e333fbbbbb5ef-primary.sqlite.zst"
+                        "primary_url": "https://dl.fedoraproject.org/pub/fedora/linux/development/rawhide/Everything/aarch64/os/repodata/819dc1b722d47222a7eb8f6bc076041753dc511825698a706ea93e87f05f306f-primary.sqlite.zst"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://dl.fedoraproject.org/pub/fedora/linux/development/rawhide/Everything/aarch64/os/ key=RPM-GPG-KEY-fedora-46-primary"
@@ -1063,9 +1063,9 @@
                     "data": {
                         "checksum": [
                             "sha256",
-                            "39e4f9c8f4242dbd9e523b755ac2b1a19c510e5657acdd6e30ff7a9070afaab1"
+                            "6ef620b9854ce8578ef432b515246c34662e74c133b382d5a2466a529a13b243"
                         ],
-                        "primary_url": "https://dl.fedoraproject.org/pub/fedora/linux/development/rawhide/Everything/x86_64/os/repodata/39e4f9c8f4242dbd9e523b755ac2b1a19c510e5657acdd6e30ff7a9070afaab1-primary.sqlite.zst"
+                        "primary_url": "https://dl.fedoraproject.org/pub/fedora/linux/development/rawhide/Everything/x86_64/os/repodata/6ef620b9854ce8578ef432b515246c34662e74c133b382d5a2466a529a13b243-primary.sqlite.zst"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://dl.fedoraproject.org/pub/fedora/linux/development/rawhide/Everything/x86_64/os/ key=RPM-GPG-KEY-fedora-46-primary"
@@ -1917,7 +1917,7 @@
                             },
                             {
                                 "url": "linux-next",
-                                "version": "next-20261221"
+                                "version": "next-20261229"
                             }
                         ]
                     },
@@ -1969,7 +1969,7 @@
                             },
                             {
                                 "url": "linux-next",
-                                "version": "next-20261221"
+                                "version": "next-20261229"
                             }
                         ]
                     },
@@ -2021,7 +2021,7 @@
                             },
                             {
                                 "url": "linux-next",
-                                "version": "next-20261221"
+                                "version": "next-20261229"
                             }
                         ]
                     },
@@ -2073,7 +2073,7 @@
                             },
                             {
                                 "url": "linux-next",
-                                "version": "next-20261221"
+                                "version": "next-20261229"
                             }
                         ]
                     },
@@ -2157,7 +2157,7 @@
                             },
                             {
                                 "url": "linux-next",
-                                "version": "next-20261221"
+                                "version": "next-20261229"
                             }
                         ]
                     },
@@ -2209,7 +2209,7 @@
                             },
                             {
                                 "url": "linux-next",
-                                "version": "next-20261221"
+                                "version": "next-20261229"
                             }
                         ]
                     },
@@ -2261,7 +2261,7 @@
                             },
                             {
                                 "url": "linux-next",
-                                "version": "next-20261221"
+                                "version": "next-20261229"
                             }
                         ]
                     },
@@ -2313,7 +2313,7 @@
                             },
                             {
                                 "url": "linux-next",
-                                "version": "next-20261221"
+                                "version": "next-20261229"
                             }
                         ]
                     },
@@ -2365,7 +2365,7 @@
                             },
                             {
                                 "url": "linux-next",
-                                "version": "next-20261221"
+                                "version": "next-20261229"
                             }
                         ]
                     },
@@ -2417,7 +2417,7 @@
                             },
                             {
                                 "url": "linux-next",
-                                "version": "next-20261221"
+                                "version": "next-20261229"
                             }
                         ]
                     },
@@ -2469,7 +2469,7 @@
                             },
                             {
                                 "url": "linux-next",
-                                "version": "next-20261221"
+                                "version": "next-20261229"
                             }
                         ]
                     },
@@ -2521,7 +2521,7 @@
                             },
                             {
                                 "url": "linux-next",
-                                "version": "next-20261221"
+                                "version": "next-20261229"
                             }
                         ]
                     },
@@ -2573,7 +2573,7 @@
                             },
                             {
                                 "url": "linux-next",
-                                "version": "next-20261221"
+                                "version": "next-20261229"
                             }
                         ]
                     },
@@ -2625,7 +2625,7 @@
                             },
                             {
                                 "url": "linux-next",
-                                "version": "next-20261221"
+                                "version": "next-20261229"
                             }
                         ]
                     },
@@ -2677,7 +2677,7 @@
                             },
                             {
                                 "url": "linux-next",
-                                "version": "next-20261221"
+                                "version": "next-20261229"
                             }
                         ]
                     },
@@ -2729,7 +2729,7 @@
                             },
                             {
                                 "url": "linux-next",
-                                "version": "next-20261221"
+                                "version": "next-20261229"
                             }
                         ]
                     },
@@ -2744,88 +2744,88 @@
             "artifact": {
                 "checksum": [
                     "sha512",
-                    "d6508c1a4871318c34fd20dbc5098734e62bd4b9f53e2e8c30f624348c5d733314c806b411719a4bb443d2989cccda045948bd5e39238c18e79914f92fbf0897"
+                    "336e38fc48d2f61ebcad77d72fdb337dd11d031e4e27da10b4f3fe2912d0e4f1077aaa80e8c142951e496cbd0c0c0d3287dc739fe3b850b7f650e2a5434fa7c5"
                 ],
                 "signature_url": null,
                 "source_index_state": {
                     "data": {
                         "checksum": [
                             "sha512",
-                            "2583f8be472ea2f2f9bdc1bc868d89702e8c7a53f32bc5b3309b893376ee200b7a6a2cc825bad25b21b65a19cc23546586329fa69dc96979fcead433033821c3"
+                            "dfdc6013ea6763de7034a7632ce1df32bb1258f37cf78db80170325051bbe27f0c5e5b83123759705b5f9dd0de1dbc020c9ff71eebe11fc1fe5eacdeda1e4145"
                         ],
-                        "primary_url": "https://download.opensuse.org/distribution/leap/16.0/repo/oss/aarch64/repodata/2583f8be472ea2f2f9bdc1bc868d89702e8c7a53f32bc5b3309b893376ee200b7a6a2cc825bad25b21b65a19cc23546586329fa69dc96979fcead433033821c3-primary.xml.zst"
+                        "primary_url": "https://download.opensuse.org/distribution/leap/16.0/repo/oss/aarch64/repodata/dfdc6013ea6763de7034a7632ce1df32bb1258f37cf78db80170325051bbe27f0c5e5b83123759705b5f9dd0de1dbc020c9ff71eebe11fc1fe5eacdeda1e4145-primary.xml.zst"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://download.opensuse.org/distribution/leap/16.0/repo/oss/aarch64/ key=RPM-GPG-KEY-opensuse-16"
                 },
-                "url": "https://download.opensuse.org/distribution/leap/16.0/repo/oss/aarch64/../aarch64/kernel-default-6.12.0-160000.42.1.aarch64.rpm",
-                "version": "6.12.0-160000.42.1"
+                "url": "https://download.opensuse.org/distribution/leap/16.0/repo/oss/aarch64/../aarch64/kernel-default-6.12.0-160000.43.1.aarch64.rpm",
+                "version": "6.12.0-160000.43.1"
             }
         },
         "openSUSE Leap (SLES Compatible) 16.0 ppc64le": {
             "artifact": {
                 "checksum": [
                     "sha512",
-                    "7c1809e1dfb840e1c87f0dd5d950e4b811a917c68df79072d845ac9c3371aead6b5077e9d823b772a1b2da242fd360a1278209955089dcb383e85e316572c962"
+                    "b7ace6fce82b20603c890844987c3d9188693733f94ca9affdadcd2736ac5b27ea975a88746928730e63c3a6d4ee18cd30b0617f40166d6efb451e423af80f67"
                 ],
                 "signature_url": null,
                 "source_index_state": {
                     "data": {
                         "checksum": [
                             "sha512",
-                            "2e9421f6269020fb2299e6312386400e4c92c98b7df250a899eb6d413ae7079b7eaaf73b4b315f9f0a8e2309e55e73999c9d2d2e91b5e93acb8c9ab58ad3f021"
+                            "3a3ba991212486121a9a99519c9d49ff6480921d011f4c1d0394d651e8f1aa9556130c45788c8d927fb5455cb02e0ddf892d6cc36befdebaa4038bce71bebbd5"
                         ],
-                        "primary_url": "https://download.opensuse.org/distribution/leap/16.0/repo/oss/ppc64le/repodata/2e9421f6269020fb2299e6312386400e4c92c98b7df250a899eb6d413ae7079b7eaaf73b4b315f9f0a8e2309e55e73999c9d2d2e91b5e93acb8c9ab58ad3f021-primary.xml.zst"
+                        "primary_url": "https://download.opensuse.org/distribution/leap/16.0/repo/oss/ppc64le/repodata/3a3ba991212486121a9a99519c9d49ff6480921d011f4c1d0394d651e8f1aa9556130c45788c8d927fb5455cb02e0ddf892d6cc36befdebaa4038bce71bebbd5-primary.xml.zst"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://download.opensuse.org/distribution/leap/16.0/repo/oss/ppc64le/ key=RPM-GPG-KEY-opensuse-16"
                 },
-                "url": "https://download.opensuse.org/distribution/leap/16.0/repo/oss/ppc64le/../ppc64le/kernel-default-6.12.0-160000.42.1.ppc64le.rpm",
-                "version": "6.12.0-160000.42.1"
+                "url": "https://download.opensuse.org/distribution/leap/16.0/repo/oss/ppc64le/../ppc64le/kernel-default-6.12.0-160000.43.1.ppc64le.rpm",
+                "version": "6.12.0-160000.43.1"
             }
         },
         "openSUSE Leap (SLES Compatible) 16.0 s390x": {
             "artifact": {
                 "checksum": [
                     "sha512",
-                    "53e917be575b2b8b98f235deb2df61a9d64fc8be6577c4d95be67d0510570d805c9eadbd20c30af9be14dba2b698740e319978d651b003a13380413bbef6a12c"
+                    "d9d9f6187768986e0927fb9cd0fe64d97e574e8f33f9bfe3889690aea10d87fb1482b804421cbd22fab356617b5601b41be871bc2eab9368c30200772f787b12"
                 ],
                 "signature_url": null,
                 "source_index_state": {
                     "data": {
                         "checksum": [
                             "sha512",
-                            "bee1e3b85ac6dcd4b0fe566b6f3259084a1359fcdd8686a9871e6c49ebfe41543ef4a1c4eace45c9707fe81126eb0011f2f80bcbb822f3977128a1173195f16b"
+                            "1c821f0668d95d95e2b4d478720024ce42e2dc2b70c889b05a99b815509c959b4b24a88da398544aafc22f39bc012f82b127c711d3322e79533fa5fb93792df6"
                         ],
-                        "primary_url": "https://download.opensuse.org/distribution/leap/16.0/repo/oss/s390x/repodata/bee1e3b85ac6dcd4b0fe566b6f3259084a1359fcdd8686a9871e6c49ebfe41543ef4a1c4eace45c9707fe81126eb0011f2f80bcbb822f3977128a1173195f16b-primary.xml.zst"
+                        "primary_url": "https://download.opensuse.org/distribution/leap/16.0/repo/oss/s390x/repodata/1c821f0668d95d95e2b4d478720024ce42e2dc2b70c889b05a99b815509c959b4b24a88da398544aafc22f39bc012f82b127c711d3322e79533fa5fb93792df6-primary.xml.zst"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://download.opensuse.org/distribution/leap/16.0/repo/oss/s390x/ key=RPM-GPG-KEY-opensuse-16"
                 },
-                "url": "https://download.opensuse.org/distribution/leap/16.0/repo/oss/s390x/../s390x/kernel-default-6.12.0-160000.42.1.s390x.rpm",
-                "version": "6.12.0-160000.42.1"
+                "url": "https://download.opensuse.org/distribution/leap/16.0/repo/oss/s390x/../s390x/kernel-default-6.12.0-160000.43.1.s390x.rpm",
+                "version": "6.12.0-160000.43.1"
             }
         },
         "openSUSE Leap (SLES Compatible) 16.0 x86_64": {
             "artifact": {
                 "checksum": [
                     "sha512",
-                    "95aea9f3a7fdd94e5a33668a6573b98ab5f105e678a2eb5dc0c30fd2fcf58161782714b96183ec3a46c1680612394be05bda425d4855597489819291a23b8135"
+                    "89806147f2003781bb8069370fb73051cfd4e81f6371fe3e3098166cd0f1060f57d72d55ee0ff96155dc63d73c707c56df167771d34c03890eb557297ff2bd58"
                 ],
                 "signature_url": null,
                 "source_index_state": {
                     "data": {
                         "checksum": [
                             "sha512",
-                            "0bba60a706672d0e22ef62bcafe62e0cafbc517d6536b9673e2c384555f05e063a6dd0c3b5908202777c03917f6b04acbeabfac5bd3f73241e6ff851f928ec99"
+                            "4eed9c5d79f0380ba4ac633a063bcc82bbe1ac33e03bbfe211d9b6e3e4fb5d5b1fe617be61bf1069834878cfc8c77e738a70677282d46b34ad13671a2ed838c6"
                         ],
-                        "primary_url": "https://download.opensuse.org/distribution/leap/16.0/repo/oss/x86_64/repodata/0bba60a706672d0e22ef62bcafe62e0cafbc517d6536b9673e2c384555f05e063a6dd0c3b5908202777c03917f6b04acbeabfac5bd3f73241e6ff851f928ec99-primary.xml.zst"
+                        "primary_url": "https://download.opensuse.org/distribution/leap/16.0/repo/oss/x86_64/repodata/4eed9c5d79f0380ba4ac633a063bcc82bbe1ac33e03bbfe211d9b6e3e4fb5d5b1fe617be61bf1069834878cfc8c77e738a70677282d46b34ad13671a2ed838c6-primary.xml.zst"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://download.opensuse.org/distribution/leap/16.0/repo/oss/x86_64/ key=RPM-GPG-KEY-opensuse-16"
                 },
-                "url": "https://download.opensuse.org/distribution/leap/16.0/repo/oss/x86_64/../x86_64/kernel-default-6.12.0-160000.42.1.x86_64.rpm",
-                "version": "6.12.0-160000.42.1"
+                "url": "https://download.opensuse.org/distribution/leap/16.0/repo/oss/x86_64/../x86_64/kernel-default-6.12.0-160000.43.1.x86_64.rpm",
+                "version": "6.12.0-160000.43.1"
             }
         },
         "openSUSE Tumbleweed aarch64": {
@@ -2876,22 +2876,22 @@
             "artifact": {
                 "checksum": [
                     "sha512",
-                    "b54c92d96d75f233ce3fa6d27b9a13fbca5052166931d318447d7f8e389fb61e3b772ec852d49ffb3901eb116902a478d7bf5dd26ad588fa5cb6e909e5921a97"
+                    "54bb800002b3542fdfc37ebf0620aedb9cb7cbc2d1f48bbb739ea4177098da0f9cb5a06b04d3f57dcd0549437b086e75329e7558b7b68f72a90355ebe1dd6f35"
                 ],
                 "signature_url": null,
                 "source_index_state": {
                     "data": {
                         "checksum": [
                             "sha512",
-                            "4dfa736c66097ee210815baac71d5b04cd88a7e51528adf8cd0b5f28b469808b15277db68f6510ceb6da9f4caf1ef8b52f27993a6636790e679937332a5d30cb"
+                            "557949752cfecb9304e62e580b4af053a88e37f53bcec662e27e4ee74210c9df3403947affa9d1e5563ec6e1d73cc5217389c60cb5086731de8fdcb9abcae7d9"
                         ],
-                        "primary_url": "https://download.opensuse.org/ports/riscv/tumbleweed/repo/oss/repodata/4dfa736c66097ee210815baac71d5b04cd88a7e51528adf8cd0b5f28b469808b15277db68f6510ceb6da9f4caf1ef8b52f27993a6636790e679937332a5d30cb-primary.xml.zst"
+                        "primary_url": "https://download.opensuse.org/ports/riscv/tumbleweed/repo/oss/repodata/557949752cfecb9304e62e580b4af053a88e37f53bcec662e27e4ee74210c9df3403947affa9d1e5563ec6e1d73cc5217389c60cb5086731de8fdcb9abcae7d9-primary.xml.zst"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://download.opensuse.org/ports/riscv/tumbleweed/repo/oss/ key=RPM-GPG-KEY-opensuse-tw"
                 },
-                "url": "https://download.opensuse.org/ports/riscv/tumbleweed/repo/oss/riscv64/kernel-default-7.3.7-1.1.riscv64.rpm",
-                "version": "7.3.7-1.1"
+                "url": "https://download.opensuse.org/ports/riscv/tumbleweed/repo/oss/riscv64/kernel-default-7.3.9-1.1.riscv64.rpm",
+                "version": "7.3.9-1.1"
             }
         },
         "openSUSE Tumbleweed s390x": {
@@ -2927,9 +2927,9 @@
                     "data": {
                         "checksum": [
                             "sha512",
-                            "7ee2f7c6c5e16747b4d8ecb50e67c955c8490168ca240f86053e6fd68a9813389b7a009aa304ac85c9b2cef8102a07f8ef2ec34979f0d9d920bdfacd38f395c5"
+                            "08d1ea0cf28853fa98ab96ea3b1f5b233e9b64e4663e6e5e0b55d9fa9aa3590401dfc4e6c6bc9bafbf8abdab7273c1e5661e7965ffee5578cc06a142e8a060a1"
                         ],
-                        "primary_url": "https://download.opensuse.org/tumbleweed/repo/oss/repodata/7ee2f7c6c5e16747b4d8ecb50e67c955c8490168ca240f86053e6fd68a9813389b7a009aa304ac85c9b2cef8102a07f8ef2ec34979f0d9d920bdfacd38f395c5-primary.xml.zst"
+                        "primary_url": "https://download.opensuse.org/tumbleweed/repo/oss/repodata/08d1ea0cf28853fa98ab96ea3b1f5b233e9b64e4663e6e5e0b55d9fa9aa3590401dfc4e6c6bc9bafbf8abdab7273c1e5661e7965ffee5578cc06a142e8a060a1-primary.xml.zst"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://download.opensuse.org/tumbleweed/repo/oss/ key=RPM-GPG-KEY-opensuse-tw"
