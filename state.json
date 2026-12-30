@@ -426,8 +426,8 @@
                 "source_index_state": {
                     "data": {
                         "db_url": "https://geo.mirror.pkgbuild.com/core/os/x86_64/core.db.tar.gz",
-                        "etag": "\"6b325fc8-20231\"",
-                        "last_modified": "Mon, 28 Dec 2026 13:10:32 GMT"
+                        "etag": "\"6b346f6d-2024f\"",
+                        "last_modified": "Wed, 30 Dec 2026 02:41:49 GMT"
                     },
                     "kind": "kconfigs.pacman.PacmanIndex",
                     "uid": "https://geo.mirror.pkgbuild.com/core/os/x86_64/ repo=core"
@@ -843,7 +843,7 @@
                     "data": {
                         "checksum": [
                             "sha256",
-                            "55cf2b890bf0502b05012e925569b0f54a58dce38ae02d059b80a8159d7a1a1c"
+                            "e34156aa69cbb619f61f15e6ef3a01da6b405cebf7af9ba4c1bd540836ab33de"
                         ],
                         "packages_path": "main/binary-arm64/Packages.xz"
                     },
@@ -865,7 +865,7 @@
                     "data": {
                         "checksum": [
                             "sha256",
-                            "1e9e1b4d8e424d99a0f5b148bd3847b8265358b246e0fdd8430e5050bc51dc3a"
+                            "13a2b77c3bb24fc80fe16c0604fbd6be737c6e2cf6101a24c0ce334a3a9fb28a"
                         ],
                         "packages_path": "main/binary-amd64/Packages.xz"
                     },
@@ -1041,9 +1041,9 @@
                     "data": {
                         "checksum": [
                             "sha256",
-                            "819dc1b722d47222a7eb8f6bc076041753dc511825698a706ea93e87f05f306f"
+                            "c555e84f1ead6f4940b61a8123148031128a2138437f258ded14d9b6f553a2aa"
                         ],
-                        "primary_url": "https://dl.fedoraproject.org/pub/fedora/linux/development/rawhide/Everything/aarch64/os/repodata/819dc1b722d47222a7eb8f6bc076041753dc511825698a706ea93e87f05f306f-primary.sqlite.zst"
+                        "primary_url": "https://dl.fedoraproject.org/pub/fedora/linux/development/rawhide/Everything/aarch64/os/repodata/c555e84f1ead6f4940b61a8123148031128a2138437f258ded14d9b6f553a2aa-primary.sqlite.zst"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://dl.fedoraproject.org/pub/fedora/linux/development/rawhide/Everything/aarch64/os/ key=RPM-GPG-KEY-fedora-46-primary"
@@ -1063,9 +1063,9 @@
                     "data": {
                         "checksum": [
                             "sha256",
-                            "6ef620b9854ce8578ef432b515246c34662e74c133b382d5a2466a529a13b243"
+                            "7e6a64d3a3cac5415e50a2aac5271dbd6e6af93a6b0bba57770d02b7c722397f"
                         ],
-                        "primary_url": "https://dl.fedoraproject.org/pub/fedora/linux/development/rawhide/Everything/x86_64/os/repodata/6ef620b9854ce8578ef432b515246c34662e74c133b382d5a2466a529a13b243-primary.sqlite.zst"
+                        "primary_url": "https://dl.fedoraproject.org/pub/fedora/linux/development/rawhide/Everything/x86_64/os/repodata/7e6a64d3a3cac5415e50a2aac5271dbd6e6af93a6b0bba57770d02b7c722397f-primary.sqlite.zst"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://dl.fedoraproject.org/pub/fedora/linux/development/rawhide/Everything/x86_64/os/ key=RPM-GPG-KEY-fedora-46-primary"
@@ -1896,16 +1896,16 @@
                                 "version": "6.18.71"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.123.tar.xz",
-                                "version": "6.12.123"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.124.tar.xz",
+                                "version": "6.12.124"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.6.166.tar.xz",
-                                "version": "6.6.166"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.6.167.tar.xz",
+                                "version": "6.6.167"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.1.196.tar.xz",
-                                "version": "6.1.196"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.1.197.tar.xz",
+                                "version": "6.1.197"
                             },
                             {
                                 "url": "https://cdn.kernel.org/pub/linux/kernel/v5.x/linux-5.15.227.tar.xz",
@@ -1948,16 +1948,16 @@
                                 "version": "6.18.71"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.123.tar.xz",
-                                "version": "6.12.123"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.124.tar.xz",
+                                "version": "6.12.124"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.6.166.tar.xz",
-                                "version": "6.6.166"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.6.167.tar.xz",
+                                "version": "6.6.167"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.1.196.tar.xz",
-                                "version": "6.1.196"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.1.197.tar.xz",
+                                "version": "6.1.197"
                             },
                             {
                                 "url": "https://cdn.kernel.org/pub/linux/kernel/v5.x/linux-5.15.227.tar.xz",
@@ -2000,16 +2000,16 @@
                                 "version": "6.18.71"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.123.tar.xz",
-                                "version": "6.12.123"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.124.tar.xz",
+                                "version": "6.12.124"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.6.166.tar.xz",
-                                "version": "6.6.166"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.6.167.tar.xz",
+                                "version": "6.6.167"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.1.196.tar.xz",
-                                "version": "6.1.196"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.1.197.tar.xz",
+                                "version": "6.1.197"
                             },
                             {
                                 "url": "https://cdn.kernel.org/pub/linux/kernel/v5.x/linux-5.15.227.tar.xz",
@@ -2052,16 +2052,16 @@
                                 "version": "6.18.71"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.123.tar.xz",
-                                "version": "6.12.123"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.124.tar.xz",
+                                "version": "6.12.124"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.6.166.tar.xz",
-                                "version": "6.6.166"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.6.167.tar.xz",
+                                "version": "6.6.167"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.1.196.tar.xz",
-                                "version": "6.1.196"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.1.197.tar.xz",
+                                "version": "6.1.197"
                             },
                             {
                                 "url": "https://cdn.kernel.org/pub/linux/kernel/v5.x/linux-5.15.227.tar.xz",
@@ -2119,7 +2119,7 @@
         "Upstream Default 6.1 aarch64": {
             "artifact": {
                 "checksum": null,
-                "signature_url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.1.196.tar.sign",
+                "signature_url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.1.197.tar.sign",
                 "source_index_state": {
                     "data": {
                         "kernels": [
@@ -2136,16 +2136,16 @@
                                 "version": "6.18.71"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.123.tar.xz",
-                                "version": "6.12.123"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.124.tar.xz",
+                                "version": "6.12.124"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.6.166.tar.xz",
-                                "version": "6.6.166"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.6.167.tar.xz",
+                                "version": "6.6.167"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.1.196.tar.xz",
-                                "version": "6.1.196"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.1.197.tar.xz",
+                                "version": "6.1.197"
                             },
                             {
                                 "url": "https://cdn.kernel.org/pub/linux/kernel/v5.x/linux-5.15.227.tar.xz",
@@ -2164,14 +2164,14 @@
                     "kind": "kconfigs.upstream.UpstreamIndex",
                     "uid": "https://www.kernel.org/feeds/kdist.xml"
                 },
-                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.1.196.tar.xz",
-                "version": "6.1.196"
+                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.1.197.tar.xz",
+                "version": "6.1.197"
             }
         },
         "Upstream Default 6.1 x86_64": {
             "artifact": {
                 "checksum": null,
-                "signature_url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.1.196.tar.sign",
+                "signature_url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.1.197.tar.sign",
                 "source_index_state": {
                     "data": {
                         "kernels": [
@@ -2188,16 +2188,16 @@
                                 "version": "6.18.71"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.123.tar.xz",
-                                "version": "6.12.123"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.124.tar.xz",
+                                "version": "6.12.124"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.6.166.tar.xz",
-                                "version": "6.6.166"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.6.167.tar.xz",
+                                "version": "6.6.167"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.1.196.tar.xz",
-                                "version": "6.1.196"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.1.197.tar.xz",
+                                "version": "6.1.197"
                             },
                             {
                                 "url": "https://cdn.kernel.org/pub/linux/kernel/v5.x/linux-5.15.227.tar.xz",
@@ -2216,14 +2216,14 @@
                     "kind": "kconfigs.upstream.UpstreamIndex",
                     "uid": "https://www.kernel.org/feeds/kdist.xml"
                 },
-                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.1.196.tar.xz",
-                "version": "6.1.196"
+                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.1.197.tar.xz",
+                "version": "6.1.197"
             }
         },
         "Upstream Default 6.12 aarch64": {
             "artifact": {
                 "checksum": null,
-                "signature_url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.123.tar.sign",
+                "signature_url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.124.tar.sign",
                 "source_index_state": {
                     "data": {
                         "kernels": [
@@ -2240,16 +2240,16 @@
                                 "version": "6.18.71"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.123.tar.xz",
-                                "version": "6.12.123"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.124.tar.xz",
+                                "version": "6.12.124"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.6.166.tar.xz",
-                                "version": "6.6.166"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.6.167.tar.xz",
+                                "version": "6.6.167"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.1.196.tar.xz",
-                                "version": "6.1.196"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.1.197.tar.xz",
+                                "version": "6.1.197"
                             },
                             {
                                 "url": "https://cdn.kernel.org/pub/linux/kernel/v5.x/linux-5.15.227.tar.xz",
@@ -2268,14 +2268,14 @@
                     "kind": "kconfigs.upstream.UpstreamIndex",
                     "uid": "https://www.kernel.org/feeds/kdist.xml"
                 },
-                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.123.tar.xz",
-                "version": "6.12.123"
+                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.124.tar.xz",
+                "version": "6.12.124"
             }
         },
         "Upstream Default 6.12 x86_64": {
             "artifact": {
                 "checksum": null,
-                "signature_url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.123.tar.sign",
+                "signature_url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.124.tar.sign",
                 "source_index_state": {
                     "data": {
                         "kernels": [
@@ -2292,16 +2292,16 @@
                                 "version": "6.18.71"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.123.tar.xz",
-                                "version": "6.12.123"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.124.tar.xz",
+                                "version": "6.12.124"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.6.166.tar.xz",
-                                "version": "6.6.166"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.6.167.tar.xz",
+                                "version": "6.6.167"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.1.196.tar.xz",
-                                "version": "6.1.196"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.1.197.tar.xz",
+                                "version": "6.1.197"
                             },
                             {
                                 "url": "https://cdn.kernel.org/pub/linux/kernel/v5.x/linux-5.15.227.tar.xz",
@@ -2320,8 +2320,8 @@
                     "kind": "kconfigs.upstream.UpstreamIndex",
                     "uid": "https://www.kernel.org/feeds/kdist.xml"
                 },
-                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.123.tar.xz",
-                "version": "6.12.123"
+                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.124.tar.xz",
+                "version": "6.12.124"
             }
         },
         "Upstream Default 6.18 aarch64": {
@@ -2344,16 +2344,16 @@
                                 "version": "6.18.71"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.123.tar.xz",
-                                "version": "6.12.123"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.124.tar.xz",
+                                "version": "6.12.124"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.6.166.tar.xz",
-                                "version": "6.6.166"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.6.167.tar.xz",
+                                "version": "6.6.167"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.1.196.tar.xz",
-                                "version": "6.1.196"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.1.197.tar.xz",
+                                "version": "6.1.197"
                             },
                             {
                                 "url": "https://cdn.kernel.org/pub/linux/kernel/v5.x/linux-5.15.227.tar.xz",
@@ -2396,16 +2396,16 @@
                                 "version": "6.18.71"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.123.tar.xz",
-                                "version": "6.12.123"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.124.tar.xz",
+                                "version": "6.12.124"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.6.166.tar.xz",
-                                "version": "6.6.166"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.6.167.tar.xz",
+                                "version": "6.6.167"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.1.196.tar.xz",
-                                "version": "6.1.196"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.1.197.tar.xz",
+                                "version": "6.1.197"
                             },
                             {
                                 "url": "https://cdn.kernel.org/pub/linux/kernel/v5.x/linux-5.15.227.tar.xz",
@@ -2431,7 +2431,7 @@
         "Upstream Default 6.6 aarch64": {
             "artifact": {
                 "checksum": null,
-                "signature_url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.6.166.tar.sign",
+                "signature_url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.6.167.tar.sign",
                 "source_index_state": {
                     "data": {
                         "kernels": [
@@ -2448,16 +2448,16 @@
                                 "version": "6.18.71"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.123.tar.xz",
-                                "version": "6.12.123"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.124.tar.xz",
+                                "version": "6.12.124"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.6.166.tar.xz",
-                                "version": "6.6.166"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.6.167.tar.xz",
+                                "version": "6.6.167"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.1.196.tar.xz",
-                                "version": "6.1.196"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.1.197.tar.xz",
+                                "version": "6.1.197"
                             },
                             {
                                 "url": "https://cdn.kernel.org/pub/linux/kernel/v5.x/linux-5.15.227.tar.xz",
@@ -2476,14 +2476,14 @@
                     "kind": "kconfigs.upstream.UpstreamIndex",
                     "uid": "https://www.kernel.org/feeds/kdist.xml"
                 },
-                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.6.166.tar.xz",
-                "version": "6.6.166"
+                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.6.167.tar.xz",
+                "version": "6.6.167"
             }
         },
         "Upstream Default 6.6 x86_64": {
             "artifact": {
                 "checksum": null,
-                "signature_url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.6.166.tar.sign",
+                "signature_url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.6.167.tar.sign",
                 "source_index_state": {
                     "data": {
                         "kernels": [
@@ -2500,16 +2500,16 @@
                                 "version": "6.18.71"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.123.tar.xz",
-                                "version": "6.12.123"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.124.tar.xz",
+                                "version": "6.12.124"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.6.166.tar.xz",
-                                "version": "6.6.166"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.6.167.tar.xz",
+                                "version": "6.6.167"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.1.196.tar.xz",
-                                "version": "6.1.196"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.1.197.tar.xz",
+                                "version": "6.1.197"
                             },
                             {
                                 "url": "https://cdn.kernel.org/pub/linux/kernel/v5.x/linux-5.15.227.tar.xz",
@@ -2528,8 +2528,8 @@
                     "kind": "kconfigs.upstream.UpstreamIndex",
                     "uid": "https://www.kernel.org/feeds/kdist.xml"
                 },
-                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.6.166.tar.xz",
-                "version": "6.6.166"
+                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.6.167.tar.xz",
+                "version": "6.6.167"
             }
         },
         "Upstream Default 7.3 aarch64": {
@@ -2552,16 +2552,16 @@
                                 "version": "6.18.71"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.123.tar.xz",
-                                "version": "6.12.123"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.124.tar.xz",
+                                "version": "6.12.124"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.6.166.tar.xz",
-                                "version": "6.6.166"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.6.167.tar.xz",
+                                "version": "6.6.167"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.1.196.tar.xz",
-                                "version": "6.1.196"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.1.197.tar.xz",
+                                "version": "6.1.197"
                             },
                             {
                                 "url": "https://cdn.kernel.org/pub/linux/kernel/v5.x/linux-5.15.227.tar.xz",
@@ -2604,16 +2604,16 @@
                                 "version": "6.18.71"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.123.tar.xz",
-                                "version": "6.12.123"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.124.tar.xz",
+                                "version": "6.12.124"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.6.166.tar.xz",
-                                "version": "6.6.166"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.6.167.tar.xz",
+                                "version": "6.6.167"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.1.196.tar.xz",
-                                "version": "6.1.196"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.1.197.tar.xz",
+                                "version": "6.1.197"
                             },
                             {
                                 "url": "https://cdn.kernel.org/pub/linux/kernel/v5.x/linux-5.15.227.tar.xz",
@@ -2656,16 +2656,16 @@
                                 "version": "6.18.71"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.123.tar.xz",
-                                "version": "6.12.123"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.124.tar.xz",
+                                "version": "6.12.124"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.6.166.tar.xz",
-                                "version": "6.6.166"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.6.167.tar.xz",
+                                "version": "6.6.167"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.1.196.tar.xz",
-                                "version": "6.1.196"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.1.197.tar.xz",
+                                "version": "6.1.197"
                             },
                             {
                                 "url": "https://cdn.kernel.org/pub/linux/kernel/v5.x/linux-5.15.227.tar.xz",
@@ -2708,16 +2708,16 @@
                                 "version": "6.18.71"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.123.tar.xz",
-                                "version": "6.12.123"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.124.tar.xz",
+                                "version": "6.12.124"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.6.166.tar.xz",
-                                "version": "6.6.166"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.6.167.tar.xz",
+                                "version": "6.6.167"
                             },
                             {
-                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.1.196.tar.xz",
-                                "version": "6.1.196"
+                                "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.1.197.tar.xz",
+                                "version": "6.1.197"
                             },
                             {
                                 "url": "https://cdn.kernel.org/pub/linux/kernel/v5.x/linux-5.15.227.tar.xz",
