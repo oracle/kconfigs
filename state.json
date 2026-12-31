@@ -426,8 +426,8 @@
                 "source_index_state": {
                     "data": {
                         "db_url": "https://geo.mirror.pkgbuild.com/core/os/x86_64/core.db.tar.gz",
-                        "etag": "\"6b346f6d-2024f\"",
-                        "last_modified": "Wed, 30 Dec 2026 02:41:49 GMT"
+                        "etag": "\"6b36730a-20230\"",
+                        "last_modified": "Thu, 31 Dec 2026 15:21:46 GMT"
                     },
                     "kind": "kconfigs.pacman.PacmanIndex",
                     "uid": "https://geo.mirror.pkgbuild.com/core/os/x86_64/ repo=core"
@@ -843,7 +843,7 @@
                     "data": {
                         "checksum": [
                             "sha256",
-                            "e34156aa69cbb619f61f15e6ef3a01da6b405cebf7af9ba4c1bd540836ab33de"
+                            "bffd8d56a6f7cc6cac557d012251adeb740932e890bf17199550a01b216bde08"
                         ],
                         "packages_path": "main/binary-arm64/Packages.xz"
                     },
@@ -865,7 +865,7 @@
                     "data": {
                         "checksum": [
                             "sha256",
-                            "13a2b77c3bb24fc80fe16c0604fbd6be737c6e2cf6101a24c0ce334a3a9fb28a"
+                            "2ce2b683bcf4220a389f0d2459e6dda78a6883ba8403231f82f00341e4052a97"
                         ],
                         "packages_path": "main/binary-amd64/Packages.xz"
                     },
@@ -1034,44 +1034,44 @@
             "artifact": {
                 "checksum": [
                     "sha256",
-                    "dee3db580380d253139f094528c6b0acb23a8244121efacd865336c55abd9cb4"
+                    "acd19e67e7aedd8ded6b32353a0acd99168a46c5553192f442a7c03b67229801"
                 ],
                 "signature_url": null,
                 "source_index_state": {
                     "data": {
                         "checksum": [
                             "sha256",
-                            "c555e84f1ead6f4940b61a8123148031128a2138437f258ded14d9b6f553a2aa"
+                            "95cad6f2370f6c7bf27a610419cc9dcd2e7e3af51a0b52a1014b8817d328b683"
                         ],
-                        "primary_url": "https://dl.fedoraproject.org/pub/fedora/linux/development/rawhide/Everything/aarch64/os/repodata/c555e84f1ead6f4940b61a8123148031128a2138437f258ded14d9b6f553a2aa-primary.sqlite.zst"
+                        "primary_url": "https://dl.fedoraproject.org/pub/fedora/linux/development/rawhide/Everything/aarch64/os/repodata/95cad6f2370f6c7bf27a610419cc9dcd2e7e3af51a0b52a1014b8817d328b683-primary.sqlite.zst"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://dl.fedoraproject.org/pub/fedora/linux/development/rawhide/Everything/aarch64/os/ key=RPM-GPG-KEY-fedora-46-primary"
                 },
-                "url": "https://dl.fedoraproject.org/pub/fedora/linux/development/rawhide/Everything/aarch64/os/Packages/k/kernel-core-7.5.0-0.rc0.261224ga79543c10b20.3.fc46.aarch64.rpm",
-                "version": "7.5.0-0.rc0.261224ga79543c10b20.3.fc46"
+                "url": "https://dl.fedoraproject.org/pub/fedora/linux/development/rawhide/Everything/aarch64/os/Packages/k/kernel-core-7.5.0-0.rc0.261230gec4bfec84a86.4.fc46.aarch64.rpm",
+                "version": "7.5.0-0.rc0.261230gec4bfec84a86.4.fc46"
             }
         },
         "Fedora Rawhide x86_64": {
             "artifact": {
                 "checksum": [
                     "sha256",
-                    "7708b7e47c4cf864eaace87f345b6b1a795aecc81c3ed0ea22e87ab5662ccccb"
+                    "63cc4579430afa77fe512b7a789bd25a655f2ca140255c6391eb602300f92d3f"
                 ],
                 "signature_url": null,
                 "source_index_state": {
                     "data": {
                         "checksum": [
                             "sha256",
-                            "7e6a64d3a3cac5415e50a2aac5271dbd6e6af93a6b0bba57770d02b7c722397f"
+                            "f3c1ba8b585cc1954791f8f0e76939a9b0401f45783f7e736fe0b5b5fa2dd489"
                         ],
-                        "primary_url": "https://dl.fedoraproject.org/pub/fedora/linux/development/rawhide/Everything/x86_64/os/repodata/7e6a64d3a3cac5415e50a2aac5271dbd6e6af93a6b0bba57770d02b7c722397f-primary.sqlite.zst"
+                        "primary_url": "https://dl.fedoraproject.org/pub/fedora/linux/development/rawhide/Everything/x86_64/os/repodata/f3c1ba8b585cc1954791f8f0e76939a9b0401f45783f7e736fe0b5b5fa2dd489-primary.sqlite.zst"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://dl.fedoraproject.org/pub/fedora/linux/development/rawhide/Everything/x86_64/os/ key=RPM-GPG-KEY-fedora-46-primary"
                 },
-                "url": "https://dl.fedoraproject.org/pub/fedora/linux/development/rawhide/Everything/x86_64/os/Packages/k/kernel-core-7.5.0-0.rc0.261224ga79543c10b20.3.fc46.x86_64.rpm",
-                "version": "7.5.0-0.rc0.261224ga79543c10b20.3.fc46"
+                "url": "https://dl.fedoraproject.org/pub/fedora/linux/development/rawhide/Everything/x86_64/os/Packages/k/kernel-core-7.5.0-0.rc0.261230gec4bfec84a86.4.fc46.x86_64.rpm",
+                "version": "7.5.0-0.rc0.261230gec4bfec84a86.4.fc46"
             }
         },
         "Oracle Linux 10 (Red Hat Compatible) x86_64": {
@@ -2920,22 +2920,22 @@
             "artifact": {
                 "checksum": [
                     "sha512",
-                    "efdcb616a5e43d5fab5ca55c75e9971e461d21077b5ef7a9bb2a26934be2d6257c6fbd71b8d2820856bb1abb34c3977fa0df37628ba8700ba63880974c57af00"
+                    "8974dae0d0904cbb3c0ac0302a45a76c26f857c13be55bd4b955ee105314395f7a9ec7e335e48032e0eb3ea4a54c6e066bb57598ca97fa8f895800b4e5a4db0b"
                 ],
                 "signature_url": null,
                 "source_index_state": {
                     "data": {
                         "checksum": [
                             "sha512",
-                            "08d1ea0cf28853fa98ab96ea3b1f5b233e9b64e4663e6e5e0b55d9fa9aa3590401dfc4e6c6bc9bafbf8abdab7273c1e5661e7965ffee5578cc06a142e8a060a1"
+                            "5d9a0042f7ab604aae33674f6d128d02b2e6dc77642ab70ca2f248748a8d52c55d53bac587b880a183ac7419c8f5042506c2e24d967d0760a5917cf440933f3c"
                         ],
-                        "primary_url": "https://download.opensuse.org/tumbleweed/repo/oss/repodata/08d1ea0cf28853fa98ab96ea3b1f5b233e9b64e4663e6e5e0b55d9fa9aa3590401dfc4e6c6bc9bafbf8abdab7273c1e5661e7965ffee5578cc06a142e8a060a1-primary.xml.zst"
+                        "primary_url": "https://download.opensuse.org/tumbleweed/repo/oss/repodata/5d9a0042f7ab604aae33674f6d128d02b2e6dc77642ab70ca2f248748a8d52c55d53bac587b880a183ac7419c8f5042506c2e24d967d0760a5917cf440933f3c-primary.xml.zst"
                     },
                     "kind": "kconfigs.rpm.RpmIndex",
                     "uid": "https://download.opensuse.org/tumbleweed/repo/oss/ key=RPM-GPG-KEY-opensuse-tw"
                 },
-                "url": "https://download.opensuse.org/tumbleweed/repo/oss/x86_64/kernel-default-7.3.10-1.1.x86_64.rpm",
-                "version": "7.3.10-1.1"
+                "url": "https://download.opensuse.org/tumbleweed/repo/oss/x86_64/kernel-default-7.4.0-1.1.x86_64.rpm",
+                "version": "7.4.0-1.1"
             }
         }
     }
